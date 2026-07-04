@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <menuitem id="menu_add_app_manager_root" name="App Manager" sequence="90"
+        web_icon='add_app_manager,static/description/icon.png' />
+
+    <menuitem id="menu_add_app_manager_companies" name="Companies" parent="menu_add_app_manager_root"
+        action="action_res_company_layout" sequence="5" groups="add_app_manager.group_add_app_manager_manager"/>
+
+    <menuitem id="menu_add_app_manager" name="Manage Apps" parent="menu_add_app_manager_root"
+        action="action_add_app_manager" />
+        
+    <menuitem id="menu_add_customize" name="Customizations" parent="menu_add_app_manager_root"
+        action="action_add_customize" />
+    
+</odoo>

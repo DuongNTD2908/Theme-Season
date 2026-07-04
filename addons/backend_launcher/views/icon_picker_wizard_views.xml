@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Icon Picker Wizard Form -->
+    <record id="view_icon_picker_wizard_form" model="ir.ui.view">
+        <field name="name">icon.picker.wizard.form</field>
+        <field name="model">icon.picker.wizard</field>
+        <field name="arch" type="xml">
+            <form string="🎨 Select Icon">
+                <field name="particle_id" invisible="1"/>
+                <field name="selected_icon" invisible="1"/>
+                
+                <div class="alert alert-info mb-3" role="alert">
+                    <i class="fa fa-info-circle me-2"/>
+                    <strong>Instructions:</strong> Click on the icon you want to use for the particle effect.
+                </div>
+                
+                <!-- Icon Grid Container -->
+                <div class="icon-picker-container">
+                    <!-- Winter / Christmas -->
+                    <div class="icon-category">
+                        <h5 class="category-title">❄️ Winter / Christmas</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '❄️'}" class="icon-btn btn btn-secondary">❄️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '⛄'}" class="icon-btn btn btn-secondary">⛄</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌨️'}" class="icon-btn btn btn-secondary">🌨️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎄'}" class="icon-btn btn btn-secondary">🎄</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎅'}" class="icon-btn btn btn-secondary">🎅</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎁'}" class="icon-btn btn btn-secondary">🎁</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🦌'}" class="icon-btn btn btn-secondary">🦌</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🔔'}" class="icon-btn btn btn-secondary">🔔</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '⭐'}" class="icon-btn btn btn-secondary">⭐</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌟'}" class="icon-btn btn btn-secondary">🌟</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '✨'}" class="icon-btn btn btn-secondary">✨</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💫'}" class="icon-btn btn btn-secondary">💫</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Spring / Flowers -->
+                    <div class="icon-category">
+                        <h5 class="category-title">🌸 Spring / Flowers</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌸'}" class="icon-btn btn btn-secondary">🌸</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌺'}" class="icon-btn btn btn-secondary">🌺</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌹'}" class="icon-btn btn btn-secondary">🌹</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌷'}" class="icon-btn btn btn-secondary">🌷</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌻'}" class="icon-btn btn btn-secondary">🌻</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌼'}" class="icon-btn btn btn-secondary">🌼</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💐'}" class="icon-btn btn btn-secondary">💐</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🦋'}" class="icon-btn btn btn-secondary">🦋</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🐝'}" class="icon-btn btn btn-secondary">🐝</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🐞'}" class="icon-btn btn btn-secondary">🐞</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌿'}" class="icon-btn btn btn-secondary">🌿</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍃'}" class="icon-btn btn btn-secondary">🍃</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Autumn / Halloween -->
+                    <div class="icon-category">
+                        <h5 class="category-title">🍂 Autumn / Halloween</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍂'}" class="icon-btn btn btn-secondary">🍂</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍁'}" class="icon-btn btn btn-secondary">🍁</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎃'}" class="icon-btn btn btn-secondary">🎃</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '👻'}" class="icon-btn btn btn-secondary">👻</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🦇'}" class="icon-btn btn btn-secondary">🦇</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🕷️'}" class="icon-btn btn btn-secondary">🕷️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🕸️'}" class="icon-btn btn btn-secondary">🕸️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌙'}" class="icon-btn btn btn-secondary">🌙</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎑'}" class="icon-btn btn btn-secondary">🎑</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍄'}" class="icon-btn btn btn-secondary">🍄</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Summer / Beach -->
+                    <div class="icon-category">
+                        <h5 class="category-title">☀️ Summer / Beach</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '☀️'}" class="icon-btn btn btn-secondary">☀️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌊'}" class="icon-btn btn btn-secondary">🌊</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🏖️'}" class="icon-btn btn btn-secondary">🏖️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌴'}" class="icon-btn btn btn-secondary">🌴</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍦'}" class="icon-btn btn btn-secondary">🍦</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍹'}" class="icon-btn btn btn-secondary">🍹</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🐚'}" class="icon-btn btn btn-secondary">🐚</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🦀'}" class="icon-btn btn btn-secondary">🦀</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🏄'}" class="icon-btn btn btn-secondary">🏄</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌅'}" class="icon-btn btn btn-secondary">🌅</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Love / Valentine -->
+                    <div class="icon-category">
+                        <h5 class="category-title">💕 Love / Valentine</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💕'}" class="icon-btn btn btn-secondary">💕</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '❤️'}" class="icon-btn btn btn-secondary">❤️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💖'}" class="icon-btn btn btn-secondary">💖</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💗'}" class="icon-btn btn btn-secondary">💗</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💘'}" class="icon-btn btn btn-secondary">💘</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💝'}" class="icon-btn btn btn-secondary">💝</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💞'}" class="icon-btn btn btn-secondary">💞</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💟'}" class="icon-btn btn btn-secondary">💟</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌹'}" class="icon-btn btn btn-secondary">🌹</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💋'}" class="icon-btn btn btn-secondary">💋</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Festival / Party -->
+                    <div class="icon-category">
+                        <h5 class="category-title">🎉 Festival / Party</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎉'}" class="icon-btn btn btn-secondary">🎉</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎊'}" class="icon-btn btn btn-secondary">🎊</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎈'}" class="icon-btn btn btn-secondary">🎈</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎆'}" class="icon-btn btn btn-secondary">🎆</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎇'}" class="icon-btn btn btn-secondary">🎇</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🪅'}" class="icon-btn btn btn-secondary">🪅</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎶'}" class="icon-btn btn btn-secondary">🎶</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎵'}" class="icon-btn btn btn-secondary">🎵</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎤'}" class="icon-btn btn btn-secondary">🎤</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎸'}" class="icon-btn btn btn-secondary">🎸</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Money / Lunar New Year -->
+                    <div class="icon-category">
+                        <h5 class="category-title">💰 Money / Lunar New Year</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💰'}" class="icon-btn btn btn-secondary">💰</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💵'}" class="icon-btn btn btn-secondary">💵</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💸'}" class="icon-btn btn btn-secondary">💸</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🤑'}" class="icon-btn btn btn-secondary">🤑</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '💲'}" class="icon-btn btn btn-secondary">💲</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🧧'}" class="icon-btn btn btn-secondary">🧧</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🏮'}" class="icon-btn btn btn-secondary">🏮</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🎋'}" class="icon-btn btn btn-secondary">🎋</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🧨'}" class="icon-btn btn btn-secondary">🧨</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Nature / Plants -->
+                    <div class="icon-category">
+                        <h5 class="category-title">🪻 Nature / Plants</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🪻'}" class="icon-btn btn btn-secondary">🪻</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌳'}" class="icon-btn btn btn-secondary">🌳</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🪴'}" class="icon-btn btn btn-secondary">🪴</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍀'}" class="icon-btn btn btn-secondary">🍀</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '☘️'}" class="icon-btn btn btn-secondary">☘️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌱'}" class="icon-btn btn btn-secondary">🌱</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🐸'}" class="icon-btn btn btn-secondary">🐸</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🐢'}" class="icon-btn btn btn-secondary">🐢</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🦎'}" class="icon-btn btn btn-secondary">🦎</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Space / Galaxy -->
+                    <div class="icon-category">
+                        <h5 class="category-title">🚀 Space / Galaxy</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🚀'}" class="icon-btn btn btn-secondary">🚀</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🛸'}" class="icon-btn btn btn-secondary">🛸</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌍'}" class="icon-btn btn btn-secondary">🌍</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌕'}" class="icon-btn btn btn-secondary">🌕</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🪐'}" class="icon-btn btn btn-secondary">🪐</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌌'}" class="icon-btn btn btn-secondary">🌌</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '👽'}" class="icon-btn btn btn-secondary">👽</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🤖'}" class="icon-btn btn btn-secondary">🤖</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🛰️'}" class="icon-btn btn btn-secondary">🛰️</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌠'}" class="icon-btn btn btn-secondary">🌠</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Food / Snacks -->
+                    <div class="icon-category">
+                        <h5 class="category-title">🍕 Food / Snacks</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍕'}" class="icon-btn btn btn-secondary">🍕</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍔'}" class="icon-btn btn btn-secondary">🍔</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍟'}" class="icon-btn btn btn-secondary">🍟</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🌮'}" class="icon-btn btn btn-secondary">🌮</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍣'}" class="icon-btn btn btn-secondary">🍣</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍜'}" class="icon-btn btn btn-secondary">🍜</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍰'}" class="icon-btn btn btn-secondary">🍰</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🧁'}" class="icon-btn btn btn-secondary">🧁</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍪'}" class="icon-btn btn btn-secondary">🍪</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍫'}" class="icon-btn btn btn-secondary">🍫</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍭'}" class="icon-btn btn btn-secondary">🍭</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '🍬'}" class="icon-btn btn btn-secondary">🍬</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Text Characters -->
+                    <div class="icon-category">
+                        <h5 class="category-title">© Symbols</h5>
+                        <div class="icon-grid">
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '☼'}" class="icon-btn btn btn-secondary">A</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': 'π'}" class="icon-btn btn btn-secondary">B</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': 'Ω'}" class="icon-btn btn btn-secondary">C</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': 'α'}" class="icon-btn btn btn-secondary">D</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': 'β'}" class="icon-btn btn btn-secondary">E</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '©'}" class="icon-btn btn btn-secondary">F</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '$'}" class="icon-btn btn btn-secondary">$</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '%'}" class="icon-btn btn btn-secondary">%</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '@'}" class="icon-btn btn btn-secondary">@</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '#'}" class="icon-btn btn btn-secondary">#</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '★'}" class="icon-btn btn btn-secondary">★</button>
+                            <button type="object" name="action_select_icon" context="{'default_selected_icon': '♦'}" class="icon-btn btn btn-secondary">♦</button>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <footer>
+                    <button string="Close" class="btn btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    
+    <!-- Action to open Icon Picker -->
+    <record id="action_icon_picker_wizard" model="ir.actions.act_window">
+        <field name="name">🎨 Select Icon</field>
+        <field name="res_model">icon.picker.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="view_icon_picker_wizard_form"/>
+    </record>
+    
+</odoo>

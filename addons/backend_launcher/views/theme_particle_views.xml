@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_theme_particle_list" model="ir.ui.view">
+        <field name="name">theme.particle.list</field>
+        <field name="model">theme.particle</field>
+        <field name="arch" type="xml">
+            <list string="Particle Effects List">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="symbol"/>
+                <field name="color_palette"/>
+                <field name="can_edit_active" column_invisible="True"/>
+                <field name="active" widget="boolean_toggle" readonly="not can_edit_active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_theme_particle_search" model="ir.ui.view">
+        <field name="name">theme.particle.search</field>
+        <field name="model">theme.particle</field>
+        <field name="arch" type="xml">
+            <search string="Search Particle Effects">
+                <field name="name"/>
+                <field name="symbol"/>
+                <filter string="Inactive" name="inactive" domain="[('active', '=', False)]"/>
+                <separator/>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_theme_particle_form" model="ir.ui.view">
+        <field name="name">theme.particle.form</field>
+        <field name="model">theme.particle</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                        <div class="oe_button_box" name="button_box">
+                            <field name="can_edit_active" invisible="1"/>
+                            <field name="active" widget="boolean_button" options="{'terminology': 'active'}" readonly="not can_edit_active"/>
+                        </div>
+
+                        <div class="oe_title">
+                            <label for="name" class="oe_edit_only" string="Effect Name"/>
+                            <h1>
+                                <field name="name" placeholder="E.g.: Snowfall..."/>
+                            </h1>
+                        </div>
+
+                    <group>
+                        <group string="🎨 Display">
+                            <label for="symbol" string="Symbol/Icon"/>
+                            <div class="o_row">
+                                <field name="symbol" placeholder="Icon: ❄️, 🍂, 💸..." class="o_field_char"/>
+                                <widget name="icon_picker_button"/>
+                            </div>
+                            <field name="color_palette" widget="color" placeholder="Choose main colors"/>
+                            <field name="sequence" groups="base.group_no_one"/>
+                        </group>
+
+                        <group string="⚙️ Physics Settings">
+                            <separator string="Size (Pixels)"/>
+                            <field name="min_size" string="Min"/>
+                            <field name="max_size" string="Max"/>
+
+                            <separator string="Fall Speed"/>
+                            <field name="min_speed" string="Min"/>
+                            <field name="max_speed" string="Max"/>
+
+                            <separator string="Opacity (0.1 - 1.0)"/>
+                            <field name="min_opacity" string="Min"/>
+                            <field name="max_opacity" string="Max"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_theme_particle" model="ir.actions.act_window">
+        <field name="name">Particle Configuration</field>
+        <field name="res_model">theme.particle</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'active_test': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new particle effect!
+            </p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,25 @@
+:root {
+    /* 1. Navbar Default Colors */
+    --theme-navbar-start: #71639e;
+    --theme-navbar-end:   #71639e;
+
+    /* 2. Sidebar Default Colors */
+    --theme-sidebar-start: rgba(102, 126, 234, 0.97);
+    --theme-sidebar-end:   rgba(118, 75, 162, 0.97);
+
+    /* 3. Button Primary Default Colors */
+    --theme-btn-text: #ffffff;
+    --theme-btn-bg:   #71639e;
+    --theme-btn-border: #ffffff;
+    --theme-btn-hover-color: #FFFFFF;
+    --theme-btn-hover-bg: #5a4f7f;
+}
+.btn-primary {
+    border-color: var(--theme-btn-border) !important;
+}
+.btn-primary:hover {
+    border-color: var(--theme-btn-border) !important;
+}
+.btn-primary:active {
+    background-color: transparent !important;
+}

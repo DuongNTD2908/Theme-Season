@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- List View -->
+    <record id="view_campaign_list" model="ir.ui.view">
+        <field name="name">theme.campaign.list</field>
+        <field name="model">theme.campaign</field>
+        <field name="arch" type="xml">
+            <list string="Campaign" decoration-muted="active == False">
+                <field name="name"/>
+                <field name="company_ids" widget="many2many_tags"/>
+                <field name="start_date"/>
+                <field name="end_date"/>
+                <field name="season_count" widget="statinfo" string=" Seasons"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_campaign_form" model="ir.ui.view">
+        <field name="name">theme.campaign.form</field>
+        <field name="model">theme.campaign</field>
+        <field name="arch" type="xml">
+            <form string="Campaign">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="company_ids" widget="many2many_tags" readonly="1"/>
+                            <field name="season_id" 
+                                   context="{'default_campaign_id': id}" 
+                                   domain="[('active', '=', True), '|', ('campaign_id', '=', False), ('campaign_id', '=', id)]"/>
+                            <field name="active"/>
+                        </group>
+                        <group>
+                            <field name="start_date"/>
+                            <field name="end_date"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View -->
+    <record id="view_campaign_search" model="ir.ui.view">
+        <field name="name">theme.campaign.search</field>
+        <field name="model">theme.campaign</field>
+        <field name="arch" type="xml">
+            <search string="Campaign">
+                <field name="name"/>
+                <filter string="Active" name="active" domain="[('active', '=', True)]"/>
+                <filter string="Inactive" name="inactive" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_campaign" model="ir.actions.act_window">
+        <field name="name">Campaign</field>
+        <field name="res_model">theme.campaign</field>
+        <field name="context">{'active_test': False}</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new campaign!
+            </p>
+            <p>
+                Manage campaigns with start and end dates. When creating a season, selecting the campaign will auto-fill the dates.
+            </p>
+        </field>
+    </record>
+</odoo>

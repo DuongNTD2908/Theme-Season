@@ -1,0 +1,2041 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* backend_launcher
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-16 02:25+0000\n"
+"PO-Revision-Date: 2026-01-16 02:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: Dun & Khim\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid ""
+"<i class=\"fa fa-arrow-left me-1\"/>\n"
+"                                                Select a preset from library<br/>or upload your own image directly."
+msgstr ""
+"<i class=\"fa fa-arrow-left me-1\"/>\n"
+"                                                Chọn mẫu có sẵn từ thư viện<br/>hoặc tải lên ảnh của bạn trực tiếp."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid ""
+"<i class=\"fa fa-exclamation-triangle me-2\"/>\n"
+"                                        <strong>Edit Mode:</strong> You can edit CSS code directly. When clicking <strong>✓ Save</strong>, the system will try to sync colors from CSS to corresponding color fields.\n"
+"                                        <br/>\n"
+"                                        <small class=\"text-muted\">If you want to regenerate CSS from current color fields, click <strong>🔄 Regenerate</strong>.</small>"
+msgstr ""
+"<i class=\"fa fa-exclamation-triangle me-2\"/>\n"
+"                                        <strong>Chế độ chỉnh sửa:</strong> Bạn có thể sửa trực tiếp mã CSS. Khi bấm <strong>✓ Lưu</strong>, hệ thống sẽ cố gắng đồng bộ màu từ CSS về các trường màu tương ứng.\n"
+"                                        <br/>\n"
+"                                        <small class=\"text-muted\">Nếu muốn tái tạo CSS từ các trường màu hiện tại, bấm <strong>🔄 Tái tạo</strong>.</small>"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid ""
+"<i class=\"fa fa-info-circle me-2\"/>\n"
+"                                        <strong>Select a 4-season color template</strong> to quickly apply a beautiful color set. You can then customize individual colors if needed."
+msgstr ""
+"<i class=\"fa fa-info-circle me-2\"/>\n"
+"                                        <strong>Chọn mẫu màu 4 mùa</strong> để áp dụng nhanh bộ màu đẹp mắt. Sau đó bạn có thể tùy chỉnh từng màu nếu cần."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid ""
+"<i class=\"fa fa-info-circle me-2\"/>\n"
+"                    <strong>Instructions:</strong> Click on the icon you want to use for the particle effect."
+msgstr "<i class=\"fa fa-info-circle me-2\"/>\n"
+"                    <strong>Hướng dẫn:</strong> Nhấp vào biểu tượng bạn muốn sử dụng cho hiệu ứng rơi."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid ""
+"<i class=\"fa fa-info-circle\"/> Click on any image below to apply it to "
+"your theme"
+msgstr ""
+"<i class=\"fa fa-info-circle\"/> Nhấp vào bất kỳ hình ảnh nào bên dưới để áp"
+" dụng cho giao diện của bạn"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid ""
+"<i>Background colors should use RGBA (with transparency) to look better over"
+" Navbar gradients.</i>"
+msgstr ""
+"<i>Màu nền nên sử dụng RGBA (có độ trong suốt) để hiển thị tốt hơn trên dải "
+"màu thanh điều hướng.</i>"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid ""
+"<span class=\"o_form_label font-weight-bold\">\n"
+"                                            <i class=\"fa fa-code me-2\"/>CSS Content (generated from color configuration)\n"
+"                                        </span>"
+msgstr ""
+"<span class=\"o_form_label font-weight-bold\">\n"
+"                                            <i class=\"fa fa-code me-2\"/>Nội dung CSS (được tạo từ cấu hình màu sắc)\n"
+"                                        </span>"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_kanban
+msgid "<span class=\"text-muted\">Company:</span>"
+msgstr "<span class=\"text-muted\">Công ty:</span>"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_kanban
+msgid "<span class=\"text-muted\">Season:</span>"
+msgstr "<span class=\"text-muted\">Mùa:</span>"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_kanban
+msgid "<span class=\"text-muted\">Theme:</span>"
+msgstr "<span class=\"text-muted\">Giao diện:</span>"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "A base theme cannot belong to a specific season!"
+msgstr "Giao diện cơ bản không thể thuộc về một mùa cụ thể!"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__action
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Action"
+msgstr "Hành động"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Activate Season"
+msgstr "Kích hoạt Mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__layout_activate
+msgid "Activated Layout"
+msgstr "Đã kích hoạt Bố cục"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__particle_activate
+msgid "Activated Particle"
+msgstr "Đã kích hoạt Hiệu ứng"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__season_activate
+msgid "Activated Season"
+msgstr "Đã kích hoạt Mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__theme_activate
+msgid "Activated Theme"
+msgstr "Đã kích hoạt Giao diện"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Activations"
+msgstr "Kích hoạt"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__active
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__active
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__active
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__active
+#: model:ir.model.fields.selection,name:backend_launcher.selection__dashboard_overview__status__active
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_campaign_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_search
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__campaign_ids
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_res_company_form_inherit_campaign
+msgid "Active Campaigns"
+msgstr "Chiến dịch đang hoạt động"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__particle_ids
+msgid "Active Particle Effects"
+msgstr "Hiệu ứng rơi đang hoạt động"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__theme_id
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_list
+msgid "Active Theme"
+msgstr "Giao diện đang hoạt động"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__campaign_ids
+msgid "Active campaigns for this company"
+msgstr "Các chiến dịch đang hoạt động cho công ty này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__particle_ids
+msgid "Active particle effects for this company"
+msgstr "Các hiệu ứng rơi đang hoạt động cho công ty này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__details
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_form_view
+msgid "Additional Details"
+msgstr "Chi tiết bổ sung"
+
+#. module: backend_launcher
+#: model:ir.module.category,name:backend_launcher.module_category_theme_season_admin_role
+msgid "Administration"
+msgstr "Quản trị"
+
+#. module: backend_launcher
+#: model:res.groups,name:backend_launcher.group_theme_season_admin
+msgid "Administrator"
+msgstr "Quản trị viên"
+
+#. module: backend_launcher
+#: model:res.groups,comment:backend_launcher.group_theme_season_admin
+msgid "Administrator has full access..."
+msgstr "Quản trị viên có toàn quyền truy cập..."
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__affected_resources
+msgid "Affected Resources"
+msgstr "Tài nguyên bị ảnh hưởng"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "All Apps"
+msgstr "Tất cả ứng dụng"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "An error occurred while deleting!"
+msgstr "Đã xảy ra lỗi khi xóa!"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "An error occurred while swapping positions."
+msgstr "Đã xảy ra lỗi khi hoán đổi vị trí."
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "App icon"
+msgstr "Biểu tượng ứng dụng"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Applications List"
+msgstr "Danh sách ứng dụng"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__background_image
+msgid "Apps Menu Background Image"
+msgstr "Ảnh nền Menu Ứng dụng"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_form_view
+msgid "Audit Log"
+msgstr "Lịch sử hoạt động"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_theme_audit_log
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_audit_log
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_list_view
+msgid "Audit Logs"
+msgstr "Lịch sử hoạt động"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_audit_log
+msgid "Audit logs track all sensitive theme management operations."
+msgstr ""
+"Lịch sử hoạt động theo dõi tất cả các hoạt động quản lý giao diện nhạy cảm."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Autumn"
+msgstr "Mùa Thu"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_template__autumn
+msgid "Autumn (Red Maple & Warmth)"
+msgstr "Mùa Thu (Lá Phong Đỏ & Ấm Áp)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Autumn Forest"
+msgstr "Rừng Thu"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__available_icons
+msgid "Available Icons"
+msgstr "Biểu tượng có sẵn"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__background_image
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Background Image"
+msgstr "Ảnh nền"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_background_template_wizard
+msgid "Background Template Selection Wizard"
+msgstr "Wizard chọn mẫu ảnh nền"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__background_image
+msgid ""
+"Background image for Apps Menu, automatically updated from the active theme"
+msgstr ""
+"Ảnh nền cho Menu Ứng dụng, tự động cập nhật từ giao diện đang hoạt động"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Background:"
+msgstr "Màu nền:"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__base_theme_id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__is_base_theme
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_res_company_form_inherit_campaign
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+msgid "Base Theme"
+msgstr "Giao diện cơ bản"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Browse Templates"
+msgstr "Duyệt mẫu"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__btn_primary_bg
+msgid "Button Bg"
+msgstr "Nền nút"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__btn_primary_hover_bg
+msgid "Button Hover Bg"
+msgstr "Nền nút khi di chuột"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__btn_primary_hover_text
+msgid "Button Hover Text"
+msgstr "Chữ nút khi di chuột"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Button Primary (.btn-primary)"
+msgstr "Nút chính (.btn-primary)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Button Primary Hover (.btn-primary:hover)"
+msgstr "Nút chính khi di chuột (.btn-primary:hover)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__btn_primary_text
+msgid "Button Text"
+msgstr "Chữ nút"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "CSS"
+msgstr "CSS"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__css_content
+msgid "CSS Content"
+msgstr "Nội dung CSS"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "CSS Editor"
+msgstr "Trình soạn thảo CSS"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__css_editor_mode
+msgid "CSS Mode"
+msgstr "Chế độ CSS"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/utils/css_sanitizer.py:0
+msgid "CSS contains potentially dangerous pattern: %s"
+msgstr "CSS chứa mẫu có khả năng gây nguy hiểm: %s"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_config__css_content
+msgid ""
+"CSS content generated from color configuration. Can be edited directly."
+msgstr ""
+"Nội dung CSS được tạo từ cấu hình màu sắc. Có thể chỉnh sửa trực tiếp."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid ""
+"CSS will be generated automatically when you select colors. Click 👁 to view "
+"or ✏️ to edit directly..."
+msgstr ""
+"CSS sẽ được tạo tự động khi bạn chọn màu. Nhấn 👁 để xem hoặc ✏️ để chỉnh sửa"
+" trực tiếp..."
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__calendar_color
+msgid "Calendar Color"
+msgstr "Màu lịch"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/dashboard_overview.py:0
+#: model:ir.actions.act_window,name:backend_launcher.action_campaign
+#: model:ir.model,name:backend_launcher.model_theme_campaign
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__campaign_id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__campaign_id
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_campaign_form
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_campaign_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_campaign_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Campaign"
+msgstr "Chiến dịch"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Campaign Information"
+msgstr "Thông tin chiến dịch"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__campaign_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__name
+msgid "Campaign Name"
+msgstr "Tên chiến dịch"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__campaign_id
+msgid "Campaign this season belongs to"
+msgstr "Chiến dịch mà mùa này thuộc về"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_calendar
+msgid "Campaign/Season Calendar"
+msgstr "Lịch Chiến dịch/Mùa"
+
+#. module: backend_launcher
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_season_campaigns
+msgid "Campaigns"
+msgstr "Chiến dịch"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__can_edit_active
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__can_edit_active
+msgid "Can Edit Active"
+msgstr "Có thể sửa trạng thái hoạt động"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid "Cannot activate a disabled season!"
+msgstr "Không thể kích hoạt một mùa đã bị vô hiệu hóa!"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "Cannot activate a theme that is deactivated!"
+msgstr "Không thể kích hoạt một giao diện đang bị hủy kích hoạt!"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid "Cannot add archived themes to season: %s"
+msgstr "Không thể thêm các giao diện đã lưu trữ vào mùa: %s"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid ""
+"Cannot assign inactive themes to season!\n"
+"The following themes are inactive: %s\n"
+"Please activate themes before assigning to season."
+msgstr ""
+"Không thể gán giao diện chưa kích hoạt vào mùa!\n"
+"Các giao diện sau chưa được kích hoạt: %s\n"
+"Vui lòng kích hoạt giao diện trước khi gán vào mùa."
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "Cannot delete a theme that is set as base theme for a company!"
+msgstr ""
+"Không thể xóa giao diện được đặt làm giao diện cơ bản cho một công ty!"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/campaign.py:0
+msgid ""
+"Cannot select Season '%s' because it is not active (active=False). Please "
+"activate the Season before assigning it to the Campaign."
+msgstr ""
+"Không thể chọn Mùa '%s' vì nó không hoạt động (active=False). Vui lòng kích "
+"hoạt Mùa trước khi gán nó cho Chiến dịch."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_form_view
+msgid "Changes"
+msgstr "Thay đổi"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Choose main colors"
+msgstr "Chọn màu chính"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Choose start and end colors to create a 135° gradient."
+msgstr "Chọn màu bắt đầu và kết thúc để tạo dải màu 135°."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Choose start and end colors to create a 180° gradient."
+msgstr "Chọn màu bắt đầu và kết thúc để tạo dải màu 180°."
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/js/icon_picker_widget.xml:0
+msgid "Select icon from available list"
+msgstr "Chọn icon từ danh sách có sẵn"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/js/icon_picker_widget.xml:0
+msgid "Click on the icon you want to use for the particle effect."
+msgstr "Nhấp vào biểu tượng bạn muốn sử dụng cho hiệu ứng rơi."
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Close"
+msgstr "Đóng"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_editor_mode__collapsed
+msgid "Collapsed"
+msgstr "Thu gọn"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__color_palette
+msgid "Color Palette"
+msgstr "Bảng màu"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_res_company
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__company_ids
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__company_ids
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__company_ids
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_season_companies
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_res_company_list_campaigns
+msgid "Companies"
+msgstr "Công ty"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_config__company_ids
+msgid "Companies (from seasons)"
+msgstr "Công ty (từ mùa)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__company_ids
+msgid "Companies from the related campaign"
+msgstr "Các công ty từ chiến dịch liên quan"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_campaign__company_ids
+msgid "Companies that can use this campaign"
+msgstr "Các công ty có thể sử dụng chiến dịch này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__company_id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__company_id
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Company"
+msgstr "Công ty"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_res_company_campaigns
+msgid "Company Campaigns"
+msgstr "Chiến dịch công ty"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Company Details"
+msgstr "Chi tiết công ty"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__favicon
+msgid "Company Favicon"
+msgstr "Favicon công ty"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__company_name
+msgid "Company Name"
+msgstr "Tên công ty"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Content"
+msgstr "Nội dung"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_campaign
+msgid "Create a new campaign!"
+msgstr "Tạo một chiến dịch mới!"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_particle
+msgid "Create a new particle effect!"
+msgstr "Tạo một hiệu ứng rơi mới!"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_season
+msgid "Create a new season!"
+msgstr "Tạo một mùa mới!"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_config
+msgid "Create a new theme!"
+msgstr "Tạo một giao diện mới!"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__theme_create
+msgid "Created Theme"
+msgstr "Đã tạo Giao diện"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__create_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__create_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__is_active
+msgid "Currently Active"
+msgstr "Hiện đang hoạt động"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__css_content
+msgid "Custom CSS Content"
+msgstr "Nội dung CSS tùy chỉnh"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__css_content
+msgid "Custom CSS content for this company"
+msgstr "Nội dung CSS tùy chỉnh cho công ty này"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Dashboard Item"
+msgstr "Mục Dashboard"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_dashboard_overview
+#: model:ir.ui.menu,name:backend_launcher.menu_dashboard_overview
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_list
+msgid "Dashboard Overview"
+msgstr "Bảng điều khiển"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_dashboard_overview
+msgid "Dashboard Overview - Campaign/Season/Theme Timeline"
+msgstr "Bảng điều khiển - Dòng thời gian Chiến dịch/Mùa/Giao diện"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_form_view
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_list_view
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Date"
+msgstr "Ngày"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Deactivate Season"
+msgstr "Hủy kích hoạt Mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__layout_deactivate
+msgid "Deactivated Layout"
+msgstr "Đã hủy kích hoạt Bố cục"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__particle_deactivate
+msgid "Deactivated Particle"
+msgstr "Đã hủy kích hoạt Hiệu ứng"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__season_deactivate
+msgid "Deactivated Season"
+msgstr "Đã hủy kích hoạt Mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__theme_deactivate
+msgid "Deactivated Theme"
+msgstr "Đã hủy kích hoạt Giao diện"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Deactivations"
+msgstr "Hủy kích hoạt"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Default icon"
+msgstr "Biểu tượng mặc định"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__base_theme_id
+msgid "Default theme activated when no campaign is running"
+msgstr ""
+"Giao diện mặc định được kích hoạt khi không có chiến dịch nào đang chạy"
+
+#. module: backend_launcher
+#: model:ir.module.category,name:backend_launcher.module_category_theme_season_designer
+#: model:res.groups,name:backend_launcher.group_theme_season_designer
+msgid "Designer"
+msgstr "Người thiết kế"
+
+#. module: backend_launcher
+#: model:res.groups,name:backend_launcher.group_theme_season_designer_manager
+msgid "Designer Manager"
+msgstr "Quản lý thiết kế"
+
+#. module: backend_launcher
+#: model:res.groups,comment:backend_launcher.group_theme_season_designer_manager
+msgid ""
+"Designer Manager has full control over Themes and Particle Effects, "
+"including activation."
+msgstr ""
+"Quản lý thiết kế có toàn quyền kiểm soát Giao diện và Hiệu ứng rơi, bao gồm "
+"cả việc kích hoạt."
+
+#. module: backend_launcher
+#: model:res.groups,comment:backend_launcher.group_theme_season_designer
+msgid ""
+"Designer can manage Themes and Particle Effects, but cannot "
+"activate/deactivate them."
+msgstr ""
+"Người thiết kế có thể quản lý Giao diện và Hiệu ứng rơi, nhưng không thể "
+"kích hoạt/hủy kích hoạt chúng."
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__display_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_season_particle__sequence
+msgid "Display order of the effect"
+msgstr "Thứ tự hiển thị của hiệu ứng"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "E.g.: Snowfall..."
+msgstr "Vd: Tuyết rơi..."
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_dashboard_overview__campaign_name
+#: model:ir.model.fields,help:backend_launcher.field_theme_campaign__name
+msgid "E.g.: Spring 2024, Summer 2024, Autumn 2024, Winter 2024"
+msgstr "Vd: Mùa Xuân 2024, Mùa Hạ 2024, Mùa Thu 2024, Mùa Đông 2024"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_season_particle__particle_symbol
+#: model:ir.model.fields,help:backend_launcher.field_theme_particle__symbol
+msgid "E.g.: ❄️, 🌸, 🍂, ❤, 💩"
+msgstr "Vd: ❄️, 🌸, 🍂, ❤, 💩"
+
+#. module: backend_launcher
+#: model:ir.model.constraint,message:backend_launcher.constraint_season_particle_season_particle_unique
+msgid "Each particle can be added only once per season!"
+msgstr "Mỗi hạt chỉ có thể được thêm một lần cho mỗi mùa!"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_editor_mode__edit
+msgid "Edit"
+msgstr "Sửa"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Edit directly"
+msgstr "Chỉnh sửa trực tiếp"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__name
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Effect Name"
+msgstr "Tên hiệu ứng"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_season_particle__is_enabled
+msgid "Enable/Disable this effect"
+msgstr "Bật/Tắt hiệu ứng này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__is_enabled
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Enabled"
+msgstr "Đã bật"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__end_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__end_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__end_date
+msgid "End Date"
+msgstr "Ngày kết thúc"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__end_date
+msgid "End date from the campaign (read-only)"
+msgstr "Ngày kết thúc từ chiến dịch (chỉ đọc)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_campaign__end_date
+msgid "End date of this campaign"
+msgstr "Ngày kết thúc của chiến dịch này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_particle__color_palette
+msgid ""
+"Enter hex codes or color names separated by commas. E.g.: #ff0000, #00ff00, "
+"blue"
+msgstr ""
+"Nhập mã hex hoặc tên màu phân cách bằng dấu phẩy. Vd: #ff0000, #00ff00, blue"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid "Error"
+msgstr "Lỗi"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid "Error: %s"
+msgstr "Lỗi: %s"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_form_view
+msgid "Event Information"
+msgstr "Thông tin sự kiện"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__dashboard_overview__status__expired
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Expired"
+msgstr "Đã hết hạn"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "Failed to load App configuration."
+msgstr "Không thể tải cấu hình Ứng dụng."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Fall Speed"
+msgstr "Tốc độ rơi"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__favicon
+msgid "Favicon displayed on the browser tab"
+msgstr "Favicon hiển thị trên tab trình duyệt"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_dashboard_overview
+msgid ""
+"Go to <strong>Action menu (⚙️) → 🔄 Refresh Dashboard Data</strong> to load "
+"campaign/season/theme data."
+msgstr ""
+"Vào menu <strong>Hành động (⚙️) → 🔄 Làm mới dữ liệu bảng điều khiển</strong> để "
+"tải dữ liệu chiến dịch/mùa/giao diện."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Gradient (135°):"
+msgstr "Dải màu (135°):"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Gradient (180°):"
+msgstr "Dải màu (180°):"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Group By"
+msgstr "Nhóm theo"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_ir_http
+msgid "HTTP Routing"
+msgstr "Định tuyến HTTP"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Hide title"
+msgstr "Ẩn tiêu đề"
+
+#. module: backend_launcher
+#: model:ir.ui.menu,name:backend_launcher.menu_mobile_home
+msgid "Home"
+msgstr "Trang chủ"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Home Menu"
+msgstr "Menu Trang chủ"
+
+#. module: backend_launcher
+#: model:ir.actions.client,name:backend_launcher.action_home_menu_client
+msgid "Home Menu (Apps)"
+msgstr "Menu Trang chủ (Ứng dụng)"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/js/icon_picker_widget.xml:0
+msgid "Instructions:"
+msgstr "Hướng dẫn:"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__id
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__id
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__id
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__id
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__id
+msgid "ID"
+msgstr "ID"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__ip_address
+msgid "IP Address"
+msgstr "Địa chỉ IP"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__icon
+msgid "Icon"
+msgstr "Biểu tượng"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_icon_picker_wizard_line
+msgid "Icon Picker Line"
+msgstr "Dòng chọn biểu tượng"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_icon_picker_wizard
+msgid "Icon Picker Wizard for Particles"
+msgstr "Trình chọn biểu tượng cho hiệu ứng rơi"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Icon: ❄️, 🍂, 💸..."
+msgstr "Biểu tượng: ❄️, 🍂, 💸..."
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__icon_ids
+msgid "Icons"
+msgstr "Biểu tượng"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_campaign_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_search
+msgid "Inactive"
+msgstr "Không hoạt động"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "Invalid template!"
+msgstr "Mẫu không hợp lệ!"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__is_active
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__is_active
+msgid "Is Active"
+msgstr "Kích hoạt"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+msgid "Is Active Theme"
+msgstr "Là giao diện đang kích hoạt"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore defaults"
+msgstr "Khôi phục mặc định"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__write_uid
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__write_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__particle_ids
+msgid "List of particle effects for this season"
+msgstr "Danh sách Hiệu ứng rơi cho mùa này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_audit_log__affected_resources
+msgid "List of resources affected by this action (Batch Log)"
+msgstr "Danh sách các tài nguyên bị ảnh hưởng bởi hành động này (Nhật ký theo lô)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__theme_ids
+msgid ""
+"List of themes belonging to this season (only active themes can be selected)"
+msgstr ""
+"Danh sách giao diện thuộc về mùa này (chỉ có thể chọn giao diện đã kích "
+"hoạt)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Load Template"
+msgstr "Tải Mẫu"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Load color set from selected template"
+msgstr "Tải bộ màu từ mẫu đã chọn"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_res_company_campaigns
+msgid "Manage campaigns for each company"
+msgstr "Quản lý chiến dịch cho từng công ty"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_campaign
+msgid ""
+"Manage campaigns with start and end dates. When creating a season, selecting"
+" the campaign will auto-fill the dates."
+msgstr ""
+"Quản lý chiến dịch với ngày bắt đầu và kết thúc. Khi tạo mùa, chọn chiến "
+"dịch sẽ tự động điền ngày."
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_season
+msgid "Manage seasons with specific start and end dates."
+msgstr "Quản lý các mùa với ngày bắt đầu và kết thúc cụ thể."
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_config
+msgid "Manage themes per season or create a default base theme."
+msgstr "Quản lý giao diện theo mùa hoặc tạo giao diện cơ bản mặc định."
+
+#. module: backend_launcher
+#: model:ir.module.category,name:backend_launcher.module_category_theme_season_marketing
+#: model:res.groups,name:backend_launcher.group_theme_season_marketing
+msgid "Marketing"
+msgstr "Người tiếp thị"
+
+#. module: backend_launcher
+#: model:res.groups,name:backend_launcher.group_theme_season_marketing_manager
+msgid "Marketing Manager"
+msgstr "Quản lý tiếp thị"
+
+#. module: backend_launcher
+#: model:res.groups,comment:backend_launcher.group_theme_season_marketing_manager
+msgid ""
+"Marketing Manager has full control over Campaigns and Seasons, including "
+"activation."
+msgstr ""
+"Quản lý tiếp thị có toàn quyền kiểm soát Chiến dịch và Mùa, bao gồm cả việc "
+"kích hoạt."
+
+#. module: backend_launcher
+#: model:res.groups,comment:backend_launcher.group_theme_season_marketing
+msgid ""
+"Marketing can manage Campaigns and Seasons, with read-only access to Themes "
+"and Particles. Cannot activate/deactivate campaigns/seasons."
+msgstr ""
+"Người tiếp thị có thể quản lý Chiến dịch và Mùa, với quyền chỉ đọc đối với "
+"Giao diện và Hạt. Không thể kích hoạt/hủy kích hoạt chiến dịch/mùa."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Max"
+msgstr "Tối đa"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__max_opacity
+msgid "Max Opacity (0.1-1.0)"
+msgstr "Độ mờ tối đa (0.1-1.0)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__max_size
+msgid "Max Size (px)"
+msgstr "Kích thước tối đa (px)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__max_speed
+msgid "Max Speed"
+msgstr "Tốc độ tối đa"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__menu_text_color
+msgid "Menu Text Color"
+msgstr "Màu chữ Menu"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Menu Text Color:"
+msgstr "Màu chữ Menu:"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Min"
+msgstr "Tối thiểu"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__min_opacity
+msgid "Min Opacity (0.1-1.0)"
+msgstr "Độ mờ tối thiểu (0.1-1.0)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__min_size
+msgid "Min Size (px)"
+msgstr "Kích thước tối thiểu (px)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__min_speed
+msgid "Min Speed"
+msgstr "Tốc độ tối thiểu"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__resource_model
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Model"
+msgstr "Mô hình"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__css_modify
+msgid "Modified CSS"
+msgstr "Đã sửa đổi CSS"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+msgid "My Company Themes"
+msgstr "Giao diện công ty tôi"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Navbar (.o_main_navbar)"
+msgstr "Thanh điều hướng (.o_main_navbar)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__navbar_color_end
+msgid "Navbar Color (End)"
+msgstr "Màu thanh điều hướng (Kết thúc)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__navbar_color_start
+msgid "Navbar Color (Start)"
+msgstr "Màu thanh điều hướng (Bắt đầu)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__new_value
+msgid "New Value"
+msgstr "Giá trị mới"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_theme_audit_log
+msgid "No audit logs yet"
+msgstr "Chưa có lịch sử hoạt động"
+
+#. module: backend_launcher
+#: model_terms:ir.actions.act_window,help:backend_launcher.action_dashboard_overview
+msgid "No dashboard data available"
+msgstr "Không có dữ liệu của bảng điều khiển"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "No empty slots!"
+msgstr "Không còn chỗ trống!"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+msgid "Not Base Theme"
+msgstr "Không phải giao diện cơ bản"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__old_value
+msgid "Old Value"
+msgstr "Giá trị cũ"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_campaign__active
+msgid "Only active campaigns are shown when creating a new season"
+msgstr "Chỉ các chiến dịch đang hoạt động mới được hiển thị khi tạo mùa mới"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Opacity (0.1 - 1.0)"
+msgstr "Độ mờ (0.1 - 1.0)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Open Campaign"
+msgstr "Mở Chiến dịch"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Open Season"
+msgstr "Mở Mùa"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Open Theme"
+msgstr "Mở Giao diện"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_res_company__page_title
+msgid "Page Title"
+msgstr "Tiêu đề trang"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__particle_id
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__particle_id
+msgid "Particle"
+msgstr "Hạt"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_theme_particle
+msgid "Particle Configuration"
+msgstr "Cấu hình hạt"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_theme_particle
+msgid "Particle Effect Configuration"
+msgstr "Cấu hình Hiệu ứng rơi"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__particle_count
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__particle_ids
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_particle
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Particle Effects"
+msgstr "Hiệu ứng rơi"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_list
+msgid "Particle Effects List"
+msgstr "Danh sách Hiệu ứng rơi"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__particle_name
+msgid "Particle Name"
+msgstr "Tên hạt"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Placeholder:"
+msgstr "Gợi ý (Placeholder):"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "Please select a template first!"
+msgstr "Vui lòng chọn một mẫu trước!"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__priority
+msgid "Priority"
+msgstr "Độ ưu tiên"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "Processing error."
+msgstr "Lỗi xử lý."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Rearrange Button (.mk_rearrange_btn)"
+msgstr "Nút sắp xếp lại (.mk_rearrange_btn)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__rearrange_btn_bg
+msgid "Rearrange Button Background Color"
+msgstr "Màu nền nút sắp xếp lại"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__rearrange_btn_text
+msgid "Rearrange Button Text Color"
+msgstr "Màu chữ nút sắp xếp lại"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__resource_id
+msgid "Record ID"
+msgstr "ID bản ghi"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__resource_name
+msgid "Record Name"
+msgstr "Tên bản ghi"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/dashboard/dashboard_list.xml:0
+msgid "Refresh Data"
+msgstr "Làm mới dữ liệu"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Regenerate CSS from current colors"
+msgstr "Tái tạo CSS từ màu hiện tại"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Remove app from slot"
+msgstr "Xóa ứng dụng khỏi ô"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Reset all to default"
+msgstr "Đặt lại tất cả về mặc định"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Reset to default order"
+msgstr "Đặt lại thứ tự mặc định"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_form_view
+msgid "Resource"
+msgstr "Tài nguyên"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Restore"
+msgstr "Khôi phục"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore all colors to default (CSS variables)"
+msgstr "Khôi phục tất cả màu về mặc định (biến CSS)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore default Button Primary"
+msgstr "Khôi phục mặc định Nút chính"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore default Button Primary Hover"
+msgstr "Khôi phục mặc định Nút chính khi di chuột"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore default Menu Text Color"
+msgstr "Khôi phục mặc định Màu chữ Menu"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore default Navbar"
+msgstr "Khôi phục mặc định Thanh điều hướng"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore default Sidebar"
+msgstr "Khôi phục mặc định Thanh bên"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Restore default Sidebar Text Color"
+msgstr "Khôi phục mặc định Màu chữ Thanh bên"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Restore: Place hidden apps into empty slots"
+msgstr "Khôi phục: Đặt các ứng dụng bị ẩn vào các ô trống"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "Restored default order (A-Z)"
+msgstr "Đã khôi phục thứ tự mặc định (A-Z)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Save and sync colors from CSS"
+msgstr "Lưu và đồng bộ màu từ CSS"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Search Dashboard"
+msgstr "Tìm kiếm bảng điều khiển"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Search Input (.mk_apps_search_input)"
+msgstr "Ô tìm kiếm (.mk_apps_search_input)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__search_input_bg
+msgid "Search Input Background Color"
+msgstr "Màu nền ô tìm kiếm"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__search_input_placeholder
+msgid "Search Input Placeholder Color"
+msgstr "Màu gợi ý ô tìm kiếm"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__search_input_text
+msgid "Search Input Text Color"
+msgstr "Màu chữ ô tìm kiếm"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_search
+msgid "Search Particle Effects"
+msgstr "Tìm kiếm Hiệu ứng rơi"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Search apps..."
+msgstr "Tìm kiếm ứng dụng..."
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/dashboard_overview.py:0
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__season_id
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__season_id
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__season_id
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Season"
+msgstr "Mùa"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_form
+msgid "Season & Theme"
+msgstr "Mùa & Giao diện"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/campaign.py:0
+msgid ""
+"Season '%s' is already assigned to Campaign '%s'.\n"
+"A season can only belong to one campaign at a time."
+msgstr ""
+"Mùa '%s' đã được gán cho Chiến dịch '%s'.\n"
+"Một mùa chỉ có thể thuộc về một chiến dịch tại một thời điểm."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Season Changes"
+msgstr "Thay đổi Mùa"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_theme_season
+msgid "Season Management"
+msgstr "Quản lý mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__season_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__name
+msgid "Season Name"
+msgstr "Tên mùa"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_season_particle
+msgid "Season Particle Relation"
+msgstr "Quan hệ Mùa - Hạt"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_res_company_form_inherit_campaign
+msgid "Season Settings"
+msgstr "Cài đặt mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__active
+msgid "Season activation status"
+msgstr "Trạng thái kích hoạt mùa"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_campaign__season_id
+msgid "Season applied to this campaign (Each campaign runs only one season)"
+msgstr "Mùa áp dụng cho chiến dịch này (Mỗi chiến dịch chỉ chạy một mùa)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_dashboard_overview__season_name
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__name
+msgid "Season name, e.g.: \"Spring 2024\", \"Summer 2024\""
+msgstr "Tên mùa, vd: \"Mùa Xuân 2024\", \"Mùa Hạ 2024\""
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__css_template
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Seasonal Color Template"
+msgstr "Mẫu màu theo mùa"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_theme_season
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__season_count
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__season_ids
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_season_seasons
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_campaign_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_search
+msgid "Seasons"
+msgstr "Mùa"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_background_template_wizard
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Select Background Template"
+msgstr "Chọn mẫu ảnh nền"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid "Select Themes for %s"
+msgstr "Chọn giao diện cho %s"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_config__css_template
+msgid "Select a seasonal color template to load quickly"
+msgstr "Chọn một mẫu màu theo mùa để tải nhanh"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Select template..."
+msgstr "Chọn mẫu..."
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard__selected_icon
+msgid "Selected Icon"
+msgstr "Chọn biểu tượng"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__selected_template
+msgid "Selected Template"
+msgstr "Mẫu đã chọn"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__sequence
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__sequence
+msgid "Sequence"
+msgstr "Trình tự"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_res_company__page_title
+msgid ""
+"Set a custom title for the browser tab. If empty, Odoo's default will be "
+"used."
+msgstr ""
+"Đặt tiêu đề tùy chỉnh cho tab trình duyệt. Nếu để trống, tiêu đề mặc định "
+"của Odoo sẽ được sử dụng."
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Shortcut: Tab"
+msgstr "Phím tắt: Tab"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Show title"
+msgstr "Hiện tiêu đề"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Sidebar (.mk_sidebar)"
+msgstr "Thanh bên (.mk_sidebar)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__sidebar_color_end
+msgid "Sidebar Color (End)"
+msgstr "Màu thanh bên (Kết thúc)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__sidebar_color_start
+msgid "Sidebar Color (Start)"
+msgstr "Màu thanh bên (Bắt đầu)"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__sidebar_text_color
+msgid "Sidebar Text Color"
+msgstr "Màu chữ thanh bên"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Sidebar Text Color:"
+msgstr "Màu chữ thanh bên:"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Size (Pixels)"
+msgstr "Kích thước (Pixels)"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Slot"
+msgstr "Ô"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "Slot Configuration"
+msgstr "Cấu hình ô"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Spring"
+msgstr "Mùa Xuân"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_template__spring
+msgid "Spring (Fresh Mint & Sakura)"
+msgstr "Mùa Xuân (Bạc Hà & Hoa Anh Đào)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Spring Blossom"
+msgstr "Hoa Xuân"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__start_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_campaign__start_date
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__start_date
+msgid "Start Date"
+msgstr "Ngày bắt đầu"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__start_date
+msgid "Start date from the campaign (read-only)"
+msgstr "Ngày bắt đầu từ chiến dịch (chỉ đọc)"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/campaign.py:0
+msgid "Start date must be earlier than end date!"
+msgstr "Ngày bắt đầu phải sớm hơn ngày kết thúc!"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_campaign__start_date
+msgid "Start date of this campaign"
+msgstr "Ngày bắt đầu của chiến dịch này"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__status
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Summer"
+msgstr "Mùa Hạ"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_template__summer
+msgid "Summer (Ocean Blue & Sunset)"
+msgstr "Mùa Hạ (Biển Xanh & Hoàng Hôn)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Summer Ocean"
+msgstr "Biển Hạ"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_season_particle__particle_symbol
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Symbol"
+msgstr "Biểu tượng"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_particle__symbol
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "Symbol/Icon"
+msgstr "Biểu tượng/Icon"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Text:"
+msgstr "Màu chữ:"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/dashboard_overview.py:0
+#: model:ir.model.fields,field_description:backend_launcher.field_background_template_wizard__theme_id
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "Theme"
+msgstr "Giao diện"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Theme Changes"
+msgstr "Thay đổi Giao diện"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__theme_color
+msgid "Theme Color"
+msgstr "Màu giao diện"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_theme_config
+msgid "Theme Configuration"
+msgstr "Cấu hình giao diện"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__theme_count
+msgid "Theme Count"
+msgstr "Số lượng giao diện"
+
+#. module: backend_launcher
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_season_root
+msgid "Theme Management"
+msgstr "Quản lý giao diện"
+
+#. module: backend_launcher
+#: model:ir.model,name:backend_launcher.model_theme_audit_log
+msgid "Theme Management Audit Log"
+msgstr "Lịch sử hoạt động quản lý giao diện"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_dashboard_overview__theme_name
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_config__name
+msgid "Theme Name"
+msgstr "Tên giao diện"
+
+#. module: backend_launcher
+#: model:ir.module.category,name:backend_launcher.module_category_theme_season_management
+msgid "Theme Season Management"
+msgstr "Quản lý giao diện theo mùa"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_theme_config
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_season__theme_ids
+#: model:ir.ui.menu,name:backend_launcher.menu_theme_season_theme
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_list
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_search
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_list
+msgid "Themes"
+msgstr "Giao diện"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "This Week"
+msgstr "Tuần này"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "This theme is not active!"
+msgstr "Giao diện này không hoạt động!"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "Today"
+msgstr "Hôm nay"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Toggle title visibility"
+msgstr "Bật/tắt hiển thị tiêu đề"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_season_form
+msgid "Trigger Cron"
+msgstr "Kích hoạt Cron"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/utils/css_sanitizer.py:0
+msgid "Unbalanced braces: %d opening vs %d closing"
+msgstr "Dấu ngoặc không cân bằng: %d mở so với %d đóng"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__dashboard_overview__status__upcoming
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_dashboard_overview_search
+msgid "Upcoming"
+msgstr "Sắp tới"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_audit_log__action__theme_update
+msgid "Updated Theme"
+msgstr "Đã cập nhật Giao diện"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_theme_audit_log__user_id
+#: model_terms:ir.ui.view,arch_db:backend_launcher.theme_audit_log_search_view
+msgid "User"
+msgstr "Người dùng"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_editor_mode__view
+msgid "View"
+msgstr "Xem"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_config_form
+msgid "View details"
+msgstr "Xem chi tiết"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_dashboard_overview__is_active
+msgid "Whether this campaign/season is currently running"
+msgstr "Liệu chiến dịch/mùa này hiện có đang chạy hay không"
+
+#. module: backend_launcher
+#: model:ir.model.fields,help:backend_launcher.field_theme_season__is_active
+msgid "Whether this season is currently applied to companies"
+msgstr "Liệu mùa này hiện có đang được áp dụng cho các công ty hay không"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Winter"
+msgstr "Mùa Đông"
+
+#. module: backend_launcher
+#: model:ir.model.fields.selection,name:backend_launcher.selection__theme_config__css_template__winter
+msgid "Winter (Frozen Ice & Night)"
+msgstr "Mùa Đông (Băng Giá & Đêm Lạnh)"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.background_template_wizard_form
+msgid "Winter Snow"
+msgstr "Tuyết Đông"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:backend_launcher.field_icon_picker_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "Trình hướng dẫn"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_particle.py:0
+msgid ""
+"You do not have permission to change the 'Active' status. Please contact the"
+" Designer Manager."
+msgstr ""
+"Bạn không có quyền thay đổi trạng thái 'Hoạt động'. Vui lòng liên hệ Quản lý"
+" thiết kế."
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/campaign.py:0
+msgid ""
+"You do not have permission to change the 'Active' status. Please contact the"
+" Marketing Manager."
+msgstr ""
+"Bạn không có quyền thay đổi trạng thái 'Hoạt động'. Vui lòng liên hệ Quản lý"
+" tiếp thị."
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid ""
+"You do not have permission to change the 'Is Active' status. Please contact "
+"the Designer Manager."
+msgstr ""
+"Bạn không có quyền thay đổi trạng thái 'Đang kích hoạt'. Vui lòng liên hệ "
+"Quản lý thiết kế."
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_season.py:0
+msgid ""
+"You do not have permission to change the 'Is Active' status. Please contact "
+"the Marketing Manager."
+msgstr ""
+"Bạn không có quyền thay đổi trạng thái 'Đang kích hoạt'. Vui lòng liên hệ "
+"Quản lý tiếp thị."
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/backend_launcher/models/theme_config.py:0
+msgid "You do not have permission to change the theme for company '%s'."
+msgstr "Bạn không có quyền thay đổi giao diện cho công ty '%s'."
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "© Symbols"
+msgstr "© Ký hiệu"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "☀️ Summer / Beach"
+msgstr "☀️ Mùa hè / Bãi biển"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "⚙️ Physics Settings"
+msgstr "⚙️ Cài đặt vật lý"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "❄️ Winter / Christmas"
+msgstr "❄️ Mùa đông / Giáng sinh"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🌸 Spring / Flowers"
+msgstr "🌸 Mùa xuân / Hoa"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🍂 Autumn / Halloween"
+msgstr "🍂 Mùa thu / Halloween"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🍕 Food / Snacks"
+msgstr "🍕 Đồ ăn / Bánh kẹo"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🎉 Festival / Party"
+msgstr "🎉 Lễ hội / Tiệc"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/js/icon_picker_widget.xml:0
+msgid "🎨 Select Icon"
+msgstr "🎨 Chọn Icon"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_theme_particle_form
+msgid "🎨 Display"
+msgstr "🎨 Hiển thị"
+
+#. module: backend_launcher
+#: model:ir.actions.act_window,name:backend_launcher.action_icon_picker_wizard
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🎨 Select Icon"
+msgstr "🎨 Chọn Icon"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "💕 Love / Valentine"
+msgstr "💕 Tình yêu / Valentine"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "💰 Money / Lunar New Year"
+msgstr "💰 Tiền / Năm mới"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🚀 Space / Galaxy"
+msgstr "🚀 Không gian / Ngân hà"
+
+#. module: backend_launcher
+#: model_terms:ir.ui.view,arch_db:backend_launcher.view_icon_picker_wizard_form
+msgid "🪻 Nature / Plants"
+msgstr "🪻 Thiên nhiên / Cây"
+
+#. module: backend_launcher
+#. odoo-python
+#: code:addons/add_app_manager/models/add_app_manager.py:0
+msgid "You can only pin up to 4 apps!"
+msgstr "Bạn chỉ có thể ghim tối đa 4 ứng dụng!"
+
+#. module: backend_launcher
+#: model:ir.model.fields,field_description:add_app_manager.field_res_users__sidebar_favorite_menu_ids
+msgid "Sidebar Favorites"
+msgstr "Ứng dụng ghim Sidebar"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/navbar/navbar.xml:0
+msgid "Pin/Unpin"
+msgstr "Ghim/Bỏ ghim"
+
+#. module: backend_launcher
+#. odoo-javascript
+#: code:addons/backend_launcher/static/src/webclient/appsmenu/appsmenu.js:0
+msgid "Could not pin app."
+msgstr "Không thể ghim ứng dụng."

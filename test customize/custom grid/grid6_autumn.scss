@@ -1,0 +1,588 @@
+/* ==========================================================================
+   GIAO DIỆN AUTUMN (THU) - DYNAMIC LAYOUT
+   Style: Glassmorphism - Golden Leaves & Harvest Orange
+   ========================================================================== */
+
+/* 1. Container Chính (Nền & Bố cục chung) */
+.mk_app_menu.dropdown-menu {
+  display: flex !important;
+  flex-direction: column !important;
+  right: 0 !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  max-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: none;
+  border-radius: 0;
+  user-select: none;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+
+  /* Giữ nguyên nền Gradient của bạn */
+  background: linear-gradient(135deg, #d66d75 0%, #f09819 50%, #edde5d 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+
+  /* Scrollbar đẹp */
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+  &::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    &:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+  }
+}
+
+/* 2. Thanh Tìm Kiếm (Giữ nguyên style của bạn) */
+.mk_sticky_search_bar {
+  padding: 20px 15px 15px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: transparent; /* Để lộ nền gradient */
+
+  .mk_search_wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 600px; /* Giới hạn chiều rộng cho đẹp */
+    margin: 0 auto;
+  }
+
+  .mk_search_input {
+    width: 100%;
+    padding: 12px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px; /* Bo tròn hơn */
+    background-color: rgba(255, 255, 255, 0.15); /* Kính mờ */
+    backdrop-filter: blur(10px);
+    color: white;
+    outline: none;
+    transition: all 0.3s;
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    &:focus {
+      background-color: rgba(255, 255, 255, 0.25);
+      border-color: #fff;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    }
+  }
+
+  .mk_search_icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+  }
+
+  .mk_search_clear {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    &:hover {
+      color: #edde5d;
+    }
+  }
+}
+
+/* 5. Style cho Ô Trống (Empty Slot) */
+.mk_app_item_link {
+  background: rgba(0, 0, 0, 0.1);
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  box-shadow: none;
+  backdrop-filter: none;
+
+  i {
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.4);
+    transition: all 0.3s;
+  }
+
+  span {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    font-style: italic;
+    font-weight: normal;
+  }
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: scale(1.05);
+
+    i {
+      color: #fff;
+      transform: rotate(90deg);
+    }
+    span {
+      color: #fff;
+    }
+  }
+}
+
+/* 6. Nút Load More (Xem tất cả) */
+.mk_load_more_btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* 7. Giao diện Full List (Fallback) - Giữ nguyên của bạn */
+.mk_full_list_view {
+  width: 100%;
+  padding: 20px;
+
+  .mk_view_header {
+    margin-bottom: 20px;
+    text-align: center;
+
+    .mk_back_btn {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      transition: all 0.3s;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.3);
+      }
+    }
+  }
+
+  .mk_apps_grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    position: relative;
+    z-index: 1;
+    justify-content: center;
+    gap: 15px;
+
+    .o_app {
+      flex: 0 0 auto;
+      width: calc(20% - 15px);
+      min-width: 100px;
+      background: none !important;
+      position: relative;
+      z-index: 1;
+      animation: fadeInUp 0.3s ease-out forwards;
+      opacity: 0;
+
+      @for $i from 1 through 20 {
+        &:nth-child(#{$i}) {
+          animation-delay: #{$i * 0.03}s;
+        }
+      }
+
+      > a {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 12px;
+        border-radius: 12px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+
+        &::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          border-radius: 12px;
+          background: rgba(255, 255, 255, 0.05);
+          opacity: 0;
+          transition: opacity 0.3s ease;
+        }
+
+        .mk_app_icon_wrapper {
+          position: relative;
+
+          &::after {
+            content: "";
+            position: absolute;
+            inset: -4px;
+            border-radius: 18px;
+            background: linear-gradient(
+              135deg,
+              rgba(255, 255, 255, 0.3),
+              rgba(255, 255, 255, 0.1)
+            );
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: -1;
+          }
+        }
+
+        .mk_app_icon {
+          width: 100%;
+          padding: 12px;
+          max-width: 70px;
+          border-radius: 14px;
+          background: linear-gradient(145deg, #ffffff, #f0f0f0);
+          transform-origin: center bottom;
+          transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15),
+            0 2px 4px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+          display: block;
+        }
+
+        .mk_app_label {
+          color: #ffffff;
+          font-weight: 600;
+          font-size: 12px;
+          margin-top: 10px;
+          text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+          transition: all 0.3s ease;
+          letter-spacing: 0.3px;
+          text-align: center;
+        }
+      }
+
+      &:hover > a {
+        &::before {
+          opacity: 1;
+        }
+
+        .mk_app_icon_wrapper::after {
+          opacity: 1;
+        }
+
+        .mk_app_icon {
+          transform: translateY(-8px) scale(1.08);
+          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25),
+            0 6px 12px rgba(0, 0, 0, 0.15), 0 0 20px rgba(255, 255, 255, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        }
+
+        .mk_app_name {
+          color: #fff;
+          transform: translateY(-2px);
+          text-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+        }
+      }
+    }
+  }
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.my_custom_grid {
+  position: relative;
+  left: 10%;
+  top: 45%;
+  transform: translate(-30%, -50%);
+  width: 400px;
+  min-height: 450px;
+  padding: 0 70px;
+  .my_grid_item_wrapper {
+    width: 140px;
+    height: 160px;
+    background: none !important;
+    position: absolute;
+    margin-left: -11px;
+    margin-top: -5px;
+    .mk_full_list_view img {
+      width: 60px;
+      height: 60px;
+    }
+    &:nth-child(1) {
+      top: 5%;
+      left: 40%;
+      animation: up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s both;
+    }
+    &:nth-child(2) {
+      top: 5%;
+      left: 78%;
+      animation: up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s both;
+    }
+    &:nth-child(3) {
+      top: 34%;
+      left: 97%;
+      animation: up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.3s both;
+    }
+    &:nth-child(4) {
+      top: 63%;
+      left: 78%;
+      animation: up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both;
+    }
+    &:nth-child(5) {
+      top: 63%;
+      left: 40%;
+      animation: up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.5s both;
+    }
+    &:nth-child(6) {
+      top: 34%;
+      left: 59%;
+      animation: up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s both;
+    }
+    > a {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-decoration: none;
+      border: none !important;
+      cursor: pointer;
+      position: relative;
+
+      /* 2. Tạo hình lục giác cho lớp vỏ (VIỀN TRẮNG) */
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      background-color: #ffffff; /* Đây là màu viền trắng */
+
+      /* 3. Hiệu ứng xoay 3D (Lật ngang) */
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Hiệu ứng nảy nhẹ */
+      box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+
+      /* Lớp nội dung màu xanh bên trong */
+      &::before {
+        content: "";
+        position: absolute;
+        /* 4. Thu nhỏ vào 3px để lộ viền trắng của thẻ cha */
+        inset: 3px;
+        background: linear-gradient(
+          135deg,
+          rgba(214, 109, 117, 0.9) 0%,
+          rgba(240, 152, 25, 0.9) 100%
+        );
+        clip-path: polygon(
+          50% 0%,
+          100% 25%,
+          100% 75%,
+          50% 100%,
+          0% 75%,
+          0% 25%
+        );
+        z-index: 0;
+        transition: background 0.3s ease;
+      }
+
+      /* Xóa bỏ after cũ nếu không cần thiết, hoặc dùng làm hiệu ứng bóng */
+      &::after {
+        display: none !important;
+      }
+
+      span {
+        display: none !important;
+      }
+
+      /* --- Hiệu ứng Hover --- */
+      &:hover {
+        /* Trả hình về vị trí thẳng */
+        z-index: 10;
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.6);
+
+        &::before {
+          background: linear-gradient(135deg, #d66d75 0%, #f09819 100%);
+        }
+      }
+
+      &.empty_slot_link {
+        background-color: #9d9d9d;
+        transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        span {
+          color: #9d9d9d;
+        }
+      }
+    }
+  }
+}
+@keyframes up {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+    filter: brightness(2);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+.mk_app_item_link {
+  min-height: auto !important;
+  &::before {
+    width: auto !important;
+    height: auto !important;
+  }
+}
+/* 1. Tắt cắt khung ở thẻ cha để nút xóa không bị mất */
+.my_custom_grid .my_grid_item_wrapper > a {
+  clip-path: none !important; /* QUAN TRỌNG: Không cắt thẻ cha nữa */
+  background-color: transparent !important; /* Làm nền trong suốt */
+  box-shadow: none !important; /* Bỏ bóng hộp cũ vì nó là hình vuông */
+  /* Dùng filter để tạo bóng đổ theo hình dáng lục giác của các lớp con */
+  filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.2));
+  overflow: visible !important; /* Cho phép nút xóa lòi ra ngoài */
+}
+
+/* 2. Tạo lớp vỏ Lục giác Trắng bằng ::after (Thay thế cho background cũ của thẻ a) */
+.my_custom_grid .my_grid_item_wrapper > a::after {
+  content: "";
+  display: block !important; /* Bắt buộc hiện lại vì code cũ có thể đã ẩn */
+  position: absolute;
+  inset: 0;
+  background-color: #ffffff; /* Màu viền trắng */
+  /* Cắt hình lục giác ở đây */
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  z-index: 0; /* Nằm dưới cùng */
+  transition: all 0.3s ease;
+}
+
+/* 3. Chỉnh lại lớp màu xanh bên trong (::before) */
+.my_custom_grid .my_grid_item_wrapper > a::before {
+  /* Giữ nguyên logic cũ nhưng đảm bảo z-index cao hơn lớp trắng */
+  z-index: 1;
+}
+
+/* 4. Đảm bảo nội dung chữ và icon nằm trên cùng */
+.my_custom_grid .my_grid_item_wrapper > a span,
+.my_custom_grid .my_grid_item_wrapper > a i {
+  z-index: 5;
+  position: relative;
+}
+
+/* 5. Cấu hình vị trí nút Xóa (mk_slot_remove_btn) */
+.mk_slot_remove_btn {
+  position: absolute;
+  /* Đặt vị trí góc trên bên phải (hoặc tùy chỉnh) */
+  top: -5px;
+  right: -5px;
+  z-index: 100 !important; /* Luôn nằm trên cùng */
+}
+
+.mk_slot_remove_btn:hover {
+  transform: scale(1.1);
+  background: #d66d75;
+}
+
+/* 6. Fix hiệu ứng Hover (Vì cấu trúc đã đổi) */
+.my_custom_grid .my_grid_item_wrapper > a:hover::after {
+  /* Khi hover vào thẻ a, đổi màu lớp vỏ trắng nếu cần */
+  /* Nếu muốn giữ nguyên màu trắng thì không cần dòng này */
+}
+
+.my_custom_grid .my_grid_item_wrapper > a:hover {
+  transform: translateY(-5px); /* Hiệu ứng bay lên nhẹ */
+  filter: drop-shadow(
+    0 0 15px rgba(59, 130, 246, 0.6)
+  ); /* Bóng sáng khi hover */
+}
+
+/* 7. Fix cho Empty Slot (Ô trống) */
+.my_custom_grid .my_grid_item_wrapper > a.empty_slot_link::after {
+  background-color: #9d9d9d; /* Màu xám cho ô trống */
+}
+
+.my_custom_grid .my_grid_item_wrapper > a i,
+.my_custom_grid .my_grid_item_wrapper > a img,
+.my_custom_grid .my_grid_item_wrapper > a .mk_app_icon,
+.my_custom_grid .my_grid_item_wrapper > a span {
+  position: relative; /* Bắt buộc phải có để z-index hoạt động */
+  z-index: 10; /* Cao hơn lớp nền (z-index: 1) */
+}
+
+.mk_app_title_wrapper {
+  display: block;
+  position: absolute;
+  font-size: 50px;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  top: 47%;
+  left: 35%;
+  width: 15%;
+}
+@media screen and (max-width: 1300px) {
+  .mk_app_title_wrapper {
+    left: 30%;
+    width: 20%;
+  }
+}
+
+@media screen and (max-width: 1050px) {
+  .mk_app_title_wrapper {
+    left: 20%;
+    width: 20%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .mk_app_title_wrapper {
+    font-size: 40px;
+    left: 5%;
+    width: 30%;
+  }
+}
+
+/* --- STYLE CHO SLOT RỖNG CUSTOM (Mới thêm) --- */
+.mk_custom_empty_slot {
+  /* Khác biệt với slot trống mặc định (dashed xám) và app (glass) */
+  &::after {
+    background: #ffffffe0 !important;
+    border: none !important;
+  }
+
+  &::before {
+    background: #f09819 !important;
+  }
+
+  .mk_app_label {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-weight: normal !important;
+  }
+
+  &:hover {
+    transform: scale(1.05) !important;
+    box-shadow: none !important;
+    &::after {
+      background: #ffffffe0 !important;
+    }
+  }
+}
+
+/* Animation xuất hiện từng item (Staggered) - Nhẹ nhàng hơn */
+.my_grid_item_wrapper {
+  animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  @for $i from 1 through 50 {
+    &:nth-child(#{$i}) {
+      animation-delay: #{$i * 0.03}s;
+    }
+  }
+}

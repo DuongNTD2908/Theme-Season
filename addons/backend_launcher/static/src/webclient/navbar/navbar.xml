@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve" >
+
+    <t t-name="backend_launcher.NavBar.AppsMenu" t-inherit="web.NavBar.AppsMenu" t-inherit-mode="extension">
+        <xpath expr="//Dropdown" position="replace">
+            <AppsMenu menuClass="'mk_app_menu'">
+                <button data-hotkey="h" title="Home Menu" class="o_navbar_apps_menu_button">
+                    <i class="oi oi-apps" />
+                </button>
+            </AppsMenu>
+        </xpath>
+    </t>
+
+    <t t-name="backend_launcher.AppsPanel">
+        <div class="mk_apps_menu_body" style="position: relative; height: 100%;" t-on-click="closeSidebar">
+
+
+            <div class="mk_sticky_search_bar" style="display: flex; align-items: center; gap: 10px;">
+
+                <t t-if="isManager">
+                    <button class="btn btn-sm mk_rearrange_btn" t-on-click="onRearrangeSlots" title="Restore: Place hidden apps into empty slots" style="padding: 8px 16px; border-radius: 8px; white-space: nowrap; transition: all 0.3s ease; backdrop-filter: blur(10px); box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <i class="fa fa-undo" style="margin-right: 5px;"/>
+                        Restore
+                    </button>
+
+                    <button class="btn btn-sm mk_rearrange_btn" t-on-click="onToggleTitle" title="Toggle title visibility" style="padding: 8px 16px; border-radius: 8px; white-space: nowrap; transition: all 0.3s ease; backdrop-filter: blur(10px); box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <i t-attf-class="fa {{ state.layoutTitle ? 'fa-eye-slash' : 'fa-eye' }}" style="margin-right: 5px;"/>
+                        <span t-if="state.layoutTitle">Hide title</span>
+                        <span t-else="">Show title</span>
+                    </button>
+                </t>
+
+                    <div class="mk_search_wrapper" style="flex: 1;">
+                    <i class="oi oi-search mk_search_icon"/>
+                    <input type="text" class="mk_search_input mk_apps_search_input" placeholder="Search apps..." t-on-input="onSearchInput" t-att-value="state.searchQuery"/>
+                    <i t-if="state.searchQuery" class="fa fa-times mk_search_clear" t-on-click="clearSearch"/>
+                </div>
+            </div>
+
+            <t t-set="slots" t-value="getOrderedSlots()"/>
+            <div class="mk_app_title_wrapper" t-if="state.layoutTitle" t-attf-style="color: {{ state.layoutTitleColor }};">
+                <t t-out="state.layoutTitle"/>
+            </div>
+
+            <div t-attf-class="my_custom_grid #{isManager and state.isDragging ? 'is-dragging' : ''}" t-on-dragover.prevent="onGridDragOver" t-on-dragleave="onGridDragLeave" t-on-drop="onGridDrop" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 180px)); justify-content: center; transition: all 0.3s;gap:10px">
+                <t t-foreach="slots" t-as="slot" t-key="slot_index">
+                    <div class="my_grid_item_wrapper" style="text-align: center;" t-att-data-slot-index="slot_index">
+                        <a href="#" t-attf-class="mk_app_item_link #{!slot ? 'empty_slot_link' : ''} #{slot and slot.isUnauthorized ? 'mk_app_unauthorized' : ''} #{state.dragOverSlot === slot_index ? 'mk_slot_drag_over' : ''}" style="padding: 5px; border: 0px solid #eee; border-radius: 8px;" t-att-draggable="isSlotDraggable(slot)" t-on-dragstart="(ev) => this.handleSlotDragStart(ev, slot, slot_index)" t-on-dragend="onDragEnd" t-on-click.prevent="() => this.handleSlotClick(slot, slot_index)">
+
+                            <t t-if="slot">
+                                <t t-if="isManager">
+                                    <button class="mk_slot_remove_btn" t-on-click="(ev) => this.onRemoveSlot(ev, slot_index)" title="Remove app from slot">
+                                        <i class="fa fa-times"/>
+                                    </button>
+                                </t>
+
+                                <!-- Render cho App bình thường -->
+                                <div class="mk_app_icon_wrapper" style="pointer-events: none;">
+                                    <img t-if="slot.webIconData" t-att-src="slot.webIconData" style="pointer-events: none;"/>
+                                    <img t-else="" src="/base/static/description/icon.png" style="pointer-events: none;"/>
+                                </div>
+                                <span class="mk_app_label" style="display: block; margin-top: 5px; font-weight: bold; pointer-events: none;" t-out="slot.label"/>
+                            </t>
+                            <t t-else="">
+                                <div style="color: #999; min-height: 60px; display: flex; flex-direction: column; justify-content: center;">
+                                    <i class="fa fa-plus"/>
+                                    <span style="font-size: 10px;">Slot <t t-out="slot_index + 1"/>
+                                    </span>
+                                </div>
+                            </t>
+                        </a>
+                    </div>
+                </t>
+            </div>
+
+            <aside t-attf-class="mk_sidebar #{state.showFullList ? 'mk_sidebar_open' : ''}" t-on-click.stop="" t-on-mouseenter="onSidebarMouseEnter" t-on-mouseleave="onSidebarMouseLeave">
+                <header class="mk_sidebar_header">
+                    <h3 class="mk_sidebar_title">Applications List</h3>
+                    <button class="mk_sidebar_reset_btn" t-on-click="resetSidebarOrder" title="Reset to default order" style="background:none; border:none; color:white; opacity:0.7; margin-right:auto; margin-left:10px;">
+                        <i class="fa fa-refresh"/>
+                    </button>
+                </header>
+
+                
+                    <button class="btn btn-primary mk_toggle_sidebar_btn" title="Shortcut: Tab" t-on-click.stop="toggleSidebar">
+                    <t t-if="state.showFullList">
+                        <i class="fa fa-times"/>Close
+                    </t>
+                    <t t-else="">
+                        <i class="fa fa-th"/>All Apps
+                    </t>
+                </button>
+
+                <div class="mk_sidebar_content">
+                    <div class="mk_sidebar_apps_list">
+                        <t t-foreach="getDisplayedApps()" t-as="app" t-key="app.id">
+                            <div t-attf-class="mk_sidebar_app_card #{state.sidebarDragIndex === app_index ? 'mk_sidebar_item_dragging' : ''}" t-att-draggable="isSidebarAppDraggable()" t-on-dragstart="(ev) => this.handleAppDragStart(ev, app, app_index)" t-on-dragend="onDragEnd" t-on-click="() => this.handleSlotClick(app)" t-on-dragover.prevent="(ev) => this.onSidebarDragOver(ev, app_index)" t-on-drop="onSidebarDrop" style="position: relative;">
+
+                                <button class="mk_pin_btn" t-on-click="(ev) => this.onTogglePin(ev, app)" title="Pin/Unpin" style="position: absolute; top: 2px; right: 2px; z-index: 20; background: none; border: none; color: white; padding: 4px;">
+                                    <i t-attf-class="fa #{state.pinnedAppIds.includes(app.id) ? 'fa-thumb-tack' : 'fa-thumb-tack'}" t-att-style="state.pinnedAppIds.includes(app.id) ? 'opacity: 1; transform: rotate(-45deg);' : 'opacity: 0.2;'"/>
+                                </button>
+
+                                <div class="mk_sidebar_app_inner">
+                                    <div class="mk_sidebar_app_icon">
+                                        <img t-if="app.webIconData" t-att-src="app.webIconData" alt="App icon"/>
+                                        <img t-else="" src="/base/static/description/icon.png" alt="Default icon"/>
+                                    </div>
+                                    <span class="mk_sidebar_app_name" t-out="app.label"/>
+                                </div>
+                            </div>
+                        </t>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </t>
+</templates>

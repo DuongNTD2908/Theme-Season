@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="backend_launcher.DashboardButtons" t-inherit="web.ListView.Buttons" t-inherit-mode="primary">
+        <xpath expr="//div[contains(@class, 'o_list_buttons')]" position="inside">
+            <button type="button" class="btn btn-primary ms-2" t-on-click="onRefreshDashboard">
+                <i class="fa fa-refresh me-1"/>Refresh Data
+            </button>
+        </xpath>
+    </t>
+</templates>

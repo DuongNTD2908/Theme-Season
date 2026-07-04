@@ -1,0 +1,630 @@
+/* ==========================================================================
+   GIAO DIỆN MODERN GRID - DYNAMIC LAYOUT
+   Style: Glassmorphism (Theo phong cách Hexagon cũ của bạn)
+   ========================================================================== */
+
+/* 1. Container Chính (Nền & Bố cục chung) */
+.mk_app_menu.dropdown-menu {
+  display: flex !important;
+  flex-direction: column !important;
+  right: 0 !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  max-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: none;
+  border-radius: 0;
+  user-select: none;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+
+  /* Giữ nguyên nền Gradient của bạn */
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+
+  /* Scrollbar đẹp */
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+  }
+}
+
+/* 2. Thanh Tìm Kiếm (Giữ nguyên style của bạn) */
+.mk_sticky_search_bar {
+  padding: 20px 15px 15px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: transparent;
+  /* Để lộ nền gradient */
+
+  .mk_search_wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    /* Giới hạn chiều rộng cho đẹp */
+    margin: 0 auto;
+  }
+
+  .mk_search_input {
+    width: 100%;
+    padding: 12px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    /* Bo tròn hơn */
+    background-color: rgba(255, 255, 255, 0.15);
+    /* Kính mờ */
+    backdrop-filter: blur(10px);
+    color: white;
+    outline: none;
+    transition: all 0.3s;
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    &:focus {
+      background-color: rgba(255, 255, 255, 0.25);
+      border-color: #fff;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    }
+  }
+
+  .mk_search_icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+  }
+
+  .mk_search_clear {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+
+    &:hover {
+      color: #ff6b6b;
+    }
+  }
+
+  /* Nút Sắp xếp lại */
+  .mk_rearrange_btn {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid #ffffff40;
+    box-shadow: none;
+    &:hover {
+      background: rgba(255, 255, 255, 0.6) !important;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+    }
+    i {
+      color: #ffffff;
+    }
+  }
+}
+
+/* 3. Lưới Ứng Dụng (Dynamic Grid) */
+.my_custom_grid {
+  display: grid;
+  /* Mặc định 10 cột */
+  grid-template-columns: repeat(10, 1fr) !important;
+  padding: 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+
+  /* Responsive */
+  @media (max-width: 992px) {
+    grid-template-columns: repeat(3, 1fr);
+
+    .my_grid_item_wrapper {
+      margin-left: 0 !important;
+    }
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 10px 20px;
+
+    .my_grid_item_wrapper {
+      margin-left: 0 !important;
+    }
+  }
+}
+
+.mk_app_item_link {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center;
+  padding: 20px;
+  min-height: 105px;
+
+  /* Style kính mờ (Glassmorphism) giống style cũ của bạn */
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  /* Bo góc thay vì lục giác */
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+  text-decoration: none !important;
+  transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+
+  /* Hiệu ứng ánh sáng quét qua khi hover */
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.08),
+      transparent
+    );
+    transition: 0.8s ease-in-out;
+  }
+
+  /* Icon */
+  .mk_app_icon_wrapper img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+    transition: transform 0.3s;
+  }
+
+  /* Label */
+  .mk_app_label {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.5px;
+  }
+
+  /* HOVER EFFECT */
+  &:hover {
+    transform: translateY(-5px) scale(1.01);
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3),
+      0 0 20px rgba(255, 255, 255, 0.2);
+    /* Glow */
+
+    &::before {
+      left: 100%;
+    }
+
+    .mk_app_icon_wrapper img {
+      transform: scale(1.15) rotate(5deg);
+    }
+  }
+}
+
+/* 5. Style cho Ô Trống (Empty Slot) */
+.mk_app_item_link.empty_slot_link {
+  background: rgba(0, 0, 0, 0.1);
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  box-shadow: none;
+  backdrop-filter: none;
+
+  i {
+    font-size: 32px;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 10px;
+    transition: all 0.3s;
+  }
+
+  span {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    font-style: italic;
+    font-weight: normal;
+  }
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: scale(1.05);
+
+    i {
+      color: #fff;
+      transform: rotate(90deg);
+    }
+
+    span {
+      color: #fff;
+    }
+  }
+}
+
+/* 6. Nút Load More (Xem tất cả) */
+.mk_load_more_btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Animation xuất hiện */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mk_app_title_wrapper {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-top: 3vh;
+  margin-bottom: 2vh;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 10;
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+/* ======================================================= */
+/* LOGIC ẨN NAVBAR CHO USER KHI MỞ APPS MENU (Full Screen) */
+/* ======================================================= */
+
+/* 1. Xử lý Navbar gốc: Cho nổi lên, trong suốt và không chiếm chỗ */
+body.mk_hide_navbar_items .o_main_navbar {
+  background-color: transparent !important;
+  /* Trong suốt */
+  background-image: none !important;
+  border-bottom: none !important;
+  /* Bỏ viền kẻ */
+  box-shadow: none !important;
+
+  /* Đưa ra khỏi dòng chảy layout */
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  z-index: 1000;
+  /* Đảm bảo nằm trên hình nền để bấm được nút Home */
+}
+
+/* 2. Ẩn các thành phần con bên trong (Menu text, Systray, Logo...) */
+body.mk_hide_navbar_items .o_main_navbar .o_menu_brand,
+body.mk_hide_navbar_items .o_main_navbar .o_menu_sections {
+  display: none !important;
+}
+
+/* 3. Style lại nút Home Menu để nó nổi bật trên nền (vì nền giờ là hình ảnh) */
+body.mk_hide_navbar_items .o_main_navbar .o_navbar_apps_menu_button {
+  display: none !important;
+}
+
+/* 4. [MOBILE] Ẩn nút hamburger menu (3 gạch) khi mở Home Menu */
+@media (max-width: 768px) {
+  body.mk_hide_navbar_items .o_main_navbar .o_menu_toggle {
+    display: none !important;
+  }
+}
+
+/* 4. [QUAN TRỌNG NHẤT] Kéo cái Panel (Dropdown) lên sát đỉnh màn hình */
+/* Class .mk_app_menu là class bạn đã define trong XML: <AppsMenu menuClass="'mk_app_menu'"> */
+body.mk_hide_navbar_items .mk_app_menu {
+  top: 0 !important;
+  /* Đè lại logic tính toán vị trí của Odoo (thường là 46px) */
+  height: 100vh !important;
+  /* Full chiều cao màn hình */
+  max-height: 100vh !important;
+  border: none !important;
+  /* Bỏ viền của dropdown */
+  margin-top: 0 !important;
+}
+
+/* 5. Đảm bảo nội dung bên trong Panel căn chỉnh đúng */
+body.mk_hide_navbar_items .mk_apps_menu_body {
+  padding-top: 50px;
+  /* Thêm padding đệm để nội dung không bị nút Home che mất */
+}
+
+body.mk_hide_navbar_items .o_navbar {
+  background: transparent !important;
+  position: fixed !important;
+  z-index: 1500 !important;
+  width: 100% !important;
+}
+
+/* ======================================================= */
+/*    LOGIC HIỂN THỊ SLOT TRỐNG KHI KÉO (DRAG & DROP)      */
+/* ======================================================= */
+
+.my_grid_item_wrapper {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.my_grid_item_wrapper:not(:has(.empty_slot_link)) {
+  animation: fadeInUp 0.4s forwards;
+}
+
+/* Mặc định, ẩn các slot trống đi (nhưng vẫn giữ khoảng trống trong layout) */
+.my_custom_grid:not(.is-dragging) .my_grid_item_wrapper:has(.empty_slot_link) {
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+}
+
+/* Khi kéo, các slot trống sẽ hiện ra mượt mà */
+.my_custom_grid.is-dragging .my_grid_item_wrapper:has(.empty_slot_link) {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
+
+/* --- STYLE CHO SLOT RỖNG CUSTOM (Mới thêm) --- */
+.mk_custom_empty_slot {
+  /* Khác biệt với slot trống mặc định (dashed xám) và app (glass) */
+  &::after {
+    background: rgba(255, 255, 255, 0.15) !important;
+    /* Nền mờ hơn */
+    border: 2px dashed rgba(255, 255, 255, 0.5);
+    /* Viền nét đứt sáng */
+  }
+
+  &::before {
+    background: none !important;
+    /* Không có nền gradient xanh */
+  }
+
+  .mk_app_label {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-weight: normal !important;
+  }
+
+  &:hover {
+    transform: scale(1.05) !important;
+
+    &::after {
+      background: rgba(255, 255, 255, 0.25) !important;
+      border-color: #fff;
+    }
+  }
+}
+
+/* Style cho nút Thêm Slot mới */
+.mk_add_empty_btn {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.4) !important;
+  border: 1px solid #ffffff40 !important;
+  box-shadow: none !important;
+  &:hover {
+    background: rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  }
+  i {
+    color: #ffffff !important;
+  }
+}
+
+/* ======================================================= */
+/*    SIDEBAR DRAG & DROP STYLES                           */
+/* ======================================================= */
+
+.mk_sidebar_app_card {
+  transition: transform 0.2s ease, background-color 0.2s ease,
+    box-shadow 0.2s ease;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  cursor: grab;
+}
+
+.mk_sidebar_item_dragging {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  border: 1px dashed rgba(255, 255, 255, 0.6) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: scale(0.98);
+  cursor: grabbing;
+}
+
+/* ======================================================= */
+/*    MOBILE-SPECIFIC STYLES                               */
+/* ======================================================= */
+
+/* Mobile Apps Menu Button - Larger touch target */
+@media (max-width: 768px) {
+  /* Increase touch target for 9-dot button */
+  .o_navbar_apps_menu_button,
+  .o_apps_menu_toggler {
+    min-width: 48px !important;
+    min-height: 48px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 12px !important;
+
+    /* Visual feedback for touch */
+    &:active {
+      background: rgba(255, 255, 255, 0.2) !important;
+      transform: scale(0.95);
+    }
+  }
+
+  /* Full-width sidebar on mobile */
+  .mk_full_apps_sidebar {
+    width: 100% !important;
+    max-width: none !important;
+    left: 0 !important;
+    right: 0 !important;
+    border-radius: 0 !important;
+  }
+
+  /* Adjust grid for mobile */
+  .my_custom_grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    padding: 10px 15px !important;
+    gap: 10px !important;
+  }
+
+  /* Smaller app items on mobile */
+  .mk_app_item_link {
+    padding: 15px 10px !important;
+    min-height: 90px !important;
+
+    .mk_app_icon_wrapper img {
+      width: 40px !important;
+      height: 40px !important;
+    }
+
+    .mk_app_label {
+      font-size: 11px !important;
+    }
+  }
+
+  /* Mobile title */
+  .mk_app_title_wrapper {
+    font-size: 1.8rem !important;
+    margin-top: 2vh !important;
+    margin-bottom: 1vh !important;
+  }
+
+  /* Mobile search bar */
+  .mk_sticky_search_bar {
+    padding: 15px 10px 10px 10px !important;
+
+    .mk_search_input {
+      padding: 10px 35px !important;
+      font-size: 14px !important;
+    }
+  }
+
+  /* Sidebar toggle button on mobile */
+  .mk_sidebar_toggle_mobile {
+    position: fixed !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    width: 56px !important;
+    height: 56px !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.9) !important;
+    color: #1e3c72 !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+    z-index: 1500 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 24px !important;
+    border: none !important;
+
+    &:active {
+      transform: scale(0.9);
+      background: rgba(255, 255, 255, 1) !important;
+    }
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .my_custom_grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    padding: 8px 10px !important;
+  }
+
+  .mk_app_item_link {
+    padding: 12px 8px !important;
+    min-height: 80px !important;
+
+    .mk_app_icon_wrapper img {
+      width: 35px !important;
+      height: 35px !important;
+    }
+
+    .mk_app_label {
+      font-size: 10px !important;
+    }
+  }
+
+  .mk_app_title_wrapper {
+    font-size: 1.4rem !important;
+  }
+}
+
+/* Touch-specific improvements */
+@media (hover: none) and (pointer: coarse) {
+  /* Remove hover effects on touch devices for better performance */
+  .mk_app_item_link:hover {
+    transform: none !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+  }
+
+  /* Add active state instead */
+  .mk_app_item_link:active {
+    transform: scale(0.95) !important;
+    background: rgba(255, 255, 255, 0.25) !important;
+  }
+
+  /* Disable drag on touch - use tap instead */
+  .my_grid_item_wrapper {
+    -webkit-user-drag: none;
+  }
+}
+
+.mk_toggle_sidebar_btn {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1515;
+  border-radius: 0 8px 8px 0;
+  padding: 15px 10px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  left: 160px;
+}
+@media screen and (max-width: 768px) {
+  .mk_toggle_sidebar_btn {
+    left: 140px;
+  }
+}

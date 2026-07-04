@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_add_app_manager_list" model="ir.ui.view">
+        <field name="name">add.app.manager.list</field>
+        <field name="model">add.app.manager</field>
+        <field name="arch" type="xml">
+            <list string="App Manager">
+                <field name="stt"/>
+                <field name="name"/>
+                <field name="menu_id"/>
+                <field name="company_id" invisible="1"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Search View -->
+    <record id="view_add_app_manager_search" model="ir.ui.view">
+        <field name="name">add.app.manager.search</field>
+        <field name="model">add.app.manager</field>
+        <field name="arch" type="xml">
+            <search string="Search App">
+                <field name="name"/>
+                <field name="menu_id"/>
+                <filter string="All" name="all" domain="[(1,'=',1)]"/>
+                <filter string="Active" name="active" domain="[('active', '=', True)]"/>
+                <filter string="Inactive" name="inactive" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_add_app_manager_form" model="ir.ui.view">
+        <field name="name">add.app.manager.form</field>
+        <field name="model">add.app.manager</field>
+        <field name="arch" type="xml">
+            <form string="App Manager">
+                <sheet>
+                    <div class="row mb-4" style="justify-content: center;">
+                        <div class="col-12">
+                            <!-- <field name="stt" widget="hexagon_preview" nolabel="1"/> -->
+                        </div>
+                    </div>
+                    <group>
+                        <field name="stt"/>
+                        <field name="name"/>
+                        <field name="menu_id"/>
+                        <field name="company_id" readonly="1"/>
+                        <field name="active"/>
+                    </group>
+                    <group>
+                        <field name="note"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+
+    <record id="action_add_app_manager" model="ir.actions.act_window">
+        <field name="name">App Manager</field>
+        <field name="res_model">add.app.manager</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_add_app_manager_list"/>
+        <field name="context">{'default_company_id': allowed_company_ids[0]}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Tạo cấu hình Menu mới cho Công ty này
+            </p>
+        </field>
+    </record>
+
+
+</odoo>

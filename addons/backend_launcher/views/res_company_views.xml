@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Inherit Company Form View -->
+    <record id="view_res_company_form_inherit_campaign" model="ir.ui.view">
+        <field name="name">res.company.form.inherit.campaign</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <notebook>
+                    <page string="Season Settings" name="season_settings" groups="backend_launcher.group_theme_season_admin">
+                        <group>
+                            <group string="Active Campaigns">
+                                <field name="campaign_ids" widget="many2many_tags" options="{'no_create': True}" readonly="1"/>
+                            </group>
+                            <group string="Base Theme">
+                                <field name="base_theme_id" options="{'no_create': True}"/>
+                                <field name="page_title"/>
+                                <field name="favicon" widget="image" class="oe_avatar" options="{'size': [32, 32]}"/>
+                            </group>
+                        </group>
+                    </page>
+                </notebook>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- List View for Companies -->
+    <record id="view_res_company_list_campaigns" model="ir.ui.view">
+        <field name="name">res.company.list.campaigns</field>
+        <field name="model">res.company</field>
+        <field name="arch" type="xml">
+            <list string="Companies" editable="top">
+                <field name="name"/>
+                <field name="campaign_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                <field name="base_theme_id" domain="[('season_ids', '=', False), ('active', '=', True)]" options="{'no_create': True}"/>
+                <field name="favicon" widget="image" class="oe_avatar" options="{'size': [32, 32]}"/>
+                <field name="page_title"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Action for Company Campaign Management -->
+    <record id="action_res_company_campaigns" model="ir.actions.act_window">
+        <field name="name">Company Campaigns</field>
+        <field name="res_model">res.company</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_res_company_list_campaigns"/>
+        <field name="groups_id" eval="[(6, 0, [ref('backend_launcher.group_theme_season_admin')])]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Manage campaigns for each company
+            </p>
+        </field>
+    </record>
+</odoo>

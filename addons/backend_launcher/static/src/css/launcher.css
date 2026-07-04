@@ -1,0 +1,12 @@
+.o_launcher_container {
+    display: flex;
+    flex-wrap: wrap;
+    background-size: cover;
+    background-position: center;
+}
+
+.o_suite_box {
+    width: 250px;
+    margin: 20px;
+    text-align: center;
+}

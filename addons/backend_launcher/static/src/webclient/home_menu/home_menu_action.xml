@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="backend_launcher.HomeMenuAction">
+        <div class="mk_home_action_container" 
+             t-ref="root"
+             t-attf-style="background-image: url('{{state.backgroundImageUrl}}'); 
+                           background-size: cover; 
+                           background-position: center; 
+                           width: 100%; 
+                           height: 100%;
+                           position: absolute;
+                           top: 0;
+                           left: 0;">
+            <AppsPanel close="() => this.close()" />
+        </div>
+    </t>
+</templates>

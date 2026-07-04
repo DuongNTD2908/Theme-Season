@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Category -->
+        <record id="module_add_app_manager" model="ir.module.category">
+            <field name="name">App Management</field>
+            <field name="description">Quản lý theme theo mùa</field>
+            <field name="sequence">100</field>
+        </record>
+
+        <record id="group_add_app_manager_designer" model="res.groups">
+            <field name="name">Designer</field>
+            <field name="category_id" ref="module_add_app_manager"/>
+        </record>
+
+        <record id="group_add_app_manager_manager" model="res.groups">
+            <field name="name">Manager</field>
+            <field name="category_id" ref="module_add_app_manager"/>
+            <field name="implied_ids" eval="[(4, ref('group_add_app_manager_designer'))]"/>
+            <field name="users" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        </record>
+
+        <record id="rule_add_app_manager_multi_company" model="ir.rule">
+            <field name="name">App Manager Multi Company Rule</field>
+            <field name="model_id" ref="model_add_app_manager"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

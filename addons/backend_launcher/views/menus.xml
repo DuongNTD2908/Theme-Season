@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="action_home_menu_client" model="ir.actions.client">
+        <field name="name">Home Menu (Apps)</field>
+        <field name="tag">backend_launcher.action_home_menu</field>
+    </record>
+    
+    <!-- Mobile Home Menu Item (visible only on mobile) -->
+    <menuitem id="menu_mobile_home"
+        name="Home"
+        action="action_home_menu_client"
+        web_icon="backend_launcher,static/src/img/menu.png"
+        sequence="1" />
+    
+    <!-- Main Menu -->
+    <menuitem id="menu_theme_season_root"
+        name="Theme Management"
+        sequence="100"
+        web_icon="backend_launcher,static/src/img/theme.png"
+        groups="group_theme_season_designer,group_theme_season_marketing,group_theme_season_admin" />
+
+
+    <!-- Sub Menus -->
+    <menuitem id="menu_dashboard_overview"
+        name="Dashboard Overview"
+        parent="menu_theme_season_root"
+        action="action_dashboard_overview"
+        groups="group_theme_season_marketing_manager,group_theme_season_admin"
+        sequence="1" />
+
+    <menuitem id="menu_theme_season_companies"
+        name="Companies"
+        parent="menu_theme_season_root"
+        action="action_res_company_campaigns"
+        groups="group_theme_season_admin" 
+        sequence="5" />
+
+    <menuitem id="menu_theme_season_campaigns"
+        name="Campaigns"
+        parent="menu_theme_season_root"
+        action="action_campaign"
+        groups="group_theme_season_marketing,group_theme_season_admin"
+        sequence="7" />
+
+    <menuitem id="menu_theme_season_seasons"
+        name="Seasons"
+        parent="menu_theme_season_root"
+        action="action_theme_season"
+        groups="group_theme_season_marketing,group_theme_season_admin"
+        sequence="10" />
+
+    <menuitem id="menu_theme_season_theme"
+        name="Themes"
+        parent="menu_theme_season_root"
+        action="action_theme_config"
+        groups="group_theme_season_designer,group_theme_season_marketing,group_theme_season_admin"
+        sequence="20" />
+
+    <menuitem id="menu_theme_particle"
+        name="Particle Effects"
+        parent="menu_theme_season_root"
+        action="action_theme_particle"
+        groups="group_theme_season_designer,group_theme_season_marketing,group_theme_season_admin"
+        sequence="40" />
+
+    <menuitem id="menu_theme_audit_log"
+        name="Audit Logs"
+        parent="menu_theme_season_root"
+        action="action_theme_audit_log"
+        groups="group_theme_season_admin,group_theme_season_designer_manager,group_theme_season_marketing_manager"
+        sequence="100" />
+</odoo>

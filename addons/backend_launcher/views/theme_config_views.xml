@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- List View -->
+    <record id="view_theme_config_list" model="ir.ui.view">
+        <field name="name">theme.config.list</field>
+        <field name="model">theme.config</field>
+        <field name="arch" type="xml">
+            <list string="Themes" decoration-muted="active == False" decoration-success="is_active == True">
+                <field name="name" />
+                <field name="season_ids" widget="many2many_tags" readonly="1" groups="backend_launcher.group_theme_season_manager" optional="hide"/>
+                <field name="company_ids" widget="many2many_tags" readonly="1" groups="backend_launcher.group_theme_season_manager" optional="hide"/>
+                <field name="is_base_theme" />
+                <field name="is_active" readonly="1" widget="boolean" />
+                <field name="priority" readonly="1"/>
+                <field name="can_edit_active" column_invisible="True"/>
+                <field name="active" widget="boolean_toggle" readonly="not can_edit_active"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_theme_config_form" model="ir.ui.view">
+        <field name="name">theme.config.form</field>
+        <field name="model">theme.config</field>
+        <field name="arch" type="xml">
+            <form string="Theme">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name" />
+                            <field name="season_ids" widget="many2many_tags" readonly="1" groups="backend_launcher.group_theme_season_manager"/>
+                            <field name="is_base_theme" readonly="1"/>
+                            <field name="company_ids" widget="many2many_tags" groups="backend_launcher.group_theme_season_manager"/>
+                        </group>
+                        <group>
+                            <field name="priority" readonly="1" />
+                            <field name="can_edit_active" invisible="1"/>
+                            <field name="active" readonly="not can_edit_active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Content" name="content">
+                            <group>
+                                <group string="Seasonal Color Template">
+                                    <div class="alert alert-info mb-3" role="alert">
+                                        <i class="fa fa-info-circle me-2"/>
+                                        <strong>Select a 4-season color template</strong> to quickly apply a beautiful color set. You can then customize individual colors if needed.
+                                    </div>
+                                    <div class="o_row" colspan="2">
+                                        <field name="css_template" placeholder="Select template..." style="min-width: 250px;" />
+                                        <button name="action_load_template" type="object" string="Load Template"
+                                            class="btn btn-primary ms-2" icon="fa-magic"
+                                            title="Load color set from selected template" />
+                                    </div>
+                                    <div class="mt-3">
+                                        <button name="action_reset_all_colors" type="object" string="Reset all to default"
+                                            class="btn btn-outline-secondary" icon="fa-refresh"
+                                            title="Restore all colors to default (CSS variables)" />
+                                    </div>
+                                </group>
+                                <group string="Background Image">
+                                    <label for="background_image"/>
+                                    <div class="d-flex align-items-start">
+                                        <!-- Image Preview -->
+                                        <field name="background_image" widget="image" 
+                                               options="{'size': [200, 200], 'preview_image': 'background_image'}" 
+                                               class="border rounded shadow-sm w-auto"/>
+                                        
+                                        <!-- Actions -->
+                                        <div class="ms-3 pt-2">
+                                            <button name="%(backend_launcher.action_background_template_wizard)d" 
+                                                    type="action" 
+                                                    string="Browse Templates" 
+                                                    class="btn btn-outline-primary btn-sm mb-2"
+                                                    icon="fa-th-large"
+                                                    context="{'default_theme_id': id}"/>
+                                            <div class="text-muted small">
+                                                <i class="fa fa-arrow-left me-1"/>
+                                                Select a preset from library<br/>or upload your own image directly.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </group>
+                            </group>
+
+                            <group>
+                                <group>
+                                    <separator string="Navbar (.o_main_navbar)" />
+                                    <div class="o_row" colspan="2">
+                                        <label string="Gradient (135°): " class="o_form_label" for="navbar_color_start"/>
+                                        <field name="navbar_color_start" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <span class="fa fa-arrow-right mx-2 text-muted" />
+                                        <field name="navbar_color_end" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_navbar_colors" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore default Navbar" />
+                                    </div>
+                                    <div class="o_row" colspan="2">
+                                        <label string="Menu Text Color: " class="o_form_label" for="menu_text_color"/>
+                                        <field name="menu_text_color" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_menu_text_color" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore default Menu Text Color" />
+                                    </div>
+                                    <div class="text-muted" colspan="2">
+                                        <i><label string="Choose start and end colors to create a 135° gradient." class="o_form_label" for="navbar_color_start"/></i>
+                                    </div>
+
+                                    <separator string="Sidebar (.mk_sidebar)" />
+                                    <div class="o_row" colspan="2">
+                                        <label string="Gradient (180°): " class="o_form_label" for="sidebar_color_start"/>
+                                        <field name="sidebar_color_start" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <span class="fa fa-arrow-down mx-2 text-muted" />
+                                        <field name="sidebar_color_end" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_sidebar_colors" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore default Sidebar" />
+                                    </div>
+                                    <div class="o_row" colspan="2">
+                                        <label string="Sidebar Text Color: " class="o_form_label" for="sidebar_text_color"/>
+                                        <field name="sidebar_text_color" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_sidebar_text_color" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore default Sidebar Text Color" />
+                                    </div>
+                                    <div class="text-muted" colspan="2">
+                                        <i><label string="Choose start and end colors to create a 180° gradient." class="o_form_label" for="sidebar_color_start"/></i>
+                                    </div>
+                                </group>
+                                <group>
+                                    <separator string="Button Primary (.btn-primary)" />
+                                    <div class="o_row" colspan="3">
+                                        <label string="Text: " class="o_form_label me-2" for="btn_primary_text"/>
+                                        <field name="btn_primary_text" widget="color" class="oe_inline" style="width: 60px;" />
+
+                                        <label string="Background: " class="o_form_label ms-3 me-2" for="btn_primary_bg"/>
+                                        <field name="btn_primary_bg" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_button_colors" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore default Button Primary" />
+                                    </div>
+
+                                    <separator string="Button Primary Hover (.btn-primary:hover)" />
+                                    <div class="o_row" colspan="3">
+                                        <label string="Text: " class="o_form_label me-2" for="btn_primary_hover_text"/>
+                                        <field name="btn_primary_hover_text" widget="color" class="oe_inline" style="width: 60px;" />
+
+                                        <label string="Background: " class="o_form_label ms-3 me-2" for="btn_primary_hover_bg"/>
+                                        <field name="btn_primary_hover_bg" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_button_hover_colors" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore default Button Primary Hover" />
+                                    </div>
+                                </group>
+                            </group>
+
+                            <group>
+                                <group>
+                                    <separator string="Rearrange Button (.mk_rearrange_btn)" />
+                                    <div class="o_row" colspan="3">
+                                        <label string="Text: " class="o_form_label me-2" for="rearrange_btn_text"/>
+                                        <field name="rearrange_btn_text" widget="color" class="oe_inline" style="width: 60px;" />
+
+                                        <label string="Background: " class="o_form_label ms-3 me-2" for="rearrange_btn_bg"/>
+                                        <field name="rearrange_btn_bg" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_rearrange_colors" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore defaults" />
+                                    </div>
+                                </group>
+                                <group>
+                                    <separator string="Search Input (.mk_apps_search_input)" />
+                                    <div class="o_row" colspan="3">
+                                        <label string="Text: " class="o_form_label me-2" for="search_input_text"/>
+                                        <field name="search_input_text" widget="color" class="oe_inline" style="width: 60px;" />
+
+                                        <label string="Background: " class="o_form_label ms-3 me-2" for="search_input_bg"/>
+                                        <field name="search_input_bg" widget="color" class="oe_inline" style="width: 60px;" />
+
+                                        <label string="Placeholder: " class="o_form_label ms-3 me-2" for="search_input_placeholder"/>
+                                        <field name="search_input_placeholder" widget="color" class="oe_inline" style="width: 60px;" />
+                                        <button name="action_reset_search_colors" type="object" icon="fa-undo" class="btn btn-link text-warning ms-3" title="Restore defaults" />
+                                    </div>
+                                    <div class="text-muted" colspan="2">
+                                        <i>Background colors should use RGBA (with transparency) to look better over Navbar gradients.</i>
+                                    </div>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="CSS" name="css_content">
+                            <group>
+                                <group string="CSS Editor" colspan="2">
+                                    <div class="o_horizontal_separator mt-2 mb-2"
+                                        style="display: flex; align-items: center; justify-content: space-between;">
+                                        <span class="o_form_label font-weight-bold">
+                                            <i class="fa fa-code me-2"/>CSS Content (generated from color configuration)
+                                        </span>
+                                        <div class="btn-group">
+                                            <!-- View Button -->
+                                            <button name="action_set_css_mode_view" type="object" icon="fa-eye"
+                                                class="btn btn-link text-info p-0 me-2"
+                                                invisible="css_editor_mode != 'collapsed'" title="View details" />
+                                            <!-- Edit Button -->
+                                            <button name="action_set_css_mode_edit" type="object" icon="fa-pencil"
+                                                class="btn btn-link text-warning p-0" 
+                                                invisible="css_editor_mode != 'collapsed'" title="Edit directly" />
+                                            <!-- Save Button (in edit mode) -->
+                                            <button name="action_save_css_content" type="object" icon="fa-check"
+                                                class="btn btn-link text-success p-0 me-2" 
+                                                invisible="css_editor_mode != 'edit'" title="Save and sync colors from CSS" />
+                                            <!-- Regenerate Button (in edit mode) -->
+                                            <button name="action_regenerate_css" type="object" icon="fa-refresh"
+                                                class="btn btn-link text-primary p-0 me-2" 
+                                                invisible="css_editor_mode != 'edit'" title="Regenerate CSS from current colors" />
+                                            <!-- Close Button -->
+                                            <button name="action_set_css_mode_collapsed" type="object" icon="fa-times"
+                                                class="btn btn-link text-danger p-0" 
+                                                invisible="css_editor_mode == 'collapsed'" title="Close" />
+                                        </div>
+                                    </div>
+
+                                    <field name="css_editor_mode" invisible="1" />
+                                    
+                                    <!-- Mode: Collapsed - Preview only -->
+                                    <field name="css_content" widget="text" nolabel="1"
+                                        invisible="css_editor_mode != 'collapsed'" readonly="1"
+                                        style="height: 180px; overflow: hidden; opacity: 0.85; background-color: #f8f9fa; border: 1px solid #dee2e6; padding: 12px; font-family: 'Fira Code', 'Consolas', monospace; font-size: 12px;"
+                                        placeholder="CSS will be generated automatically when you select colors. Click 👁 to view or ✏️ to edit directly..." />
+                                    
+                                    <!-- Mode: View - Full readonly -->
+                                    <field name="css_content" widget="text" nolabel="1"
+                                        invisible="css_editor_mode != 'view'" readonly="1"
+                                        style="min-height: 500px; background-color: #1e1e1e; color: #d4d4d4; border: 1px solid #3c3c3c; padding: 15px; font-family: 'Fira Code', 'Consolas', monospace; font-size: 13px; border-radius: 6px;" />
+                                    
+                                    <!-- Mode: Edit - Editable -->
+                                    <field name="css_content" widget="text" nolabel="1"
+                                        invisible="css_editor_mode != 'edit'" readonly="0"
+                                        style="min-height: 500px; background-color: #1e1e1e; color: #ffffff; border: 2px solid #667eea; padding: 15px; font-family: 'Fira Code', 'Consolas', monospace; font-size: 13px; border-radius: 6px;" />
+                                    
+                                    <div class="alert alert-warning mt-3" role="alert" invisible="css_editor_mode != 'edit'">
+                                        <i class="fa fa-exclamation-triangle me-2"/>
+                                        <strong>Edit Mode:</strong> You can edit CSS code directly. When clicking <strong>✓ Save</strong>, the system will try to sync colors from CSS to corresponding color fields.
+                                        <br/>
+                                        <small class="text-muted">If you want to regenerate CSS from current color fields, click <strong>🔄 Regenerate</strong>.</small>
+                                    </div>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View -->
+    <record id="view_theme_config_search" model="ir.ui.view">
+        <field name="name">theme.config.search</field>
+        <field name="model">theme.config</field>
+        <field name="arch" type="xml">
+            <search string="Themes">
+                <field name="name" />
+                <field name="season_ids" groups="backend_launcher.group_theme_season_manager"/>
+                <field name="company_ids" groups="backend_launcher.group_theme_season_manager"/>
+                <filter string="My Company Themes" name="my_company" domain="[('company_ids', 'in', allowed_company_ids)]" />
+                <filter string="Active" name="active" domain="[('active', '=', True)]" />
+                <filter string="Inactive" name="inactive" domain="[('active', '=', False)]" />
+                <filter string="Is Active Theme" name="is_active" domain="[('is_active', '=', True)]" />
+                <filter string="Base Theme" name="base_theme" domain="[('is_base_theme', '=', True)]" />
+                <filter string="Not Base Theme" name="not_base_theme" domain="[('is_base_theme', '=', False)]" />
+            </search>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_theme_config" model="ir.actions.act_window">
+        <field name="name">Themes</field>
+        <field name="res_model">theme.config</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'active_test': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create a new theme!
+            </p>
+            <p>
+                Manage themes per season or create a default base theme.
+            </p>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Background Template Wizard Form -->
+    <record id="background_template_wizard_form" model="ir.ui.view">
+        <field name="name">background.template.wizard.form</field>
+        <field name="model">background.template.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Select Background Template">
+                <sheet>
+                    <div class="alert alert-info" role="alert" style="margin-bottom: 20px;">
+                        <i class="fa fa-info-circle"/> Click on any image below to apply it to your theme
+                    </div>
+                    
+                    <!-- Template Gallery -->
+                    <div class="container-fluid">
+                        <div class="row" style="row-gap: 20px;">
+                            <!-- Spring -->
+                            <div class="col-4" style="text-align: center;">
+                                <button name="action_select_template" type="object" 
+                                        context="{'default_selected_template': 'spring'}"
+                                        class="btn btn-light" style="padding: 10px; border: 2px solid #dee2e6; border-radius: 8px; width: 100%;">
+                                    <img src="/backend_launcher/static/img/backgrounds/spring.png" 
+                                         alt="Spring" 
+                                         style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px;"/>
+                                    <div style="margin-top: 8px; font-weight: bold;">Spring Blossom</div>
+                                </button>
+                            </div>
+                            
+                            <!-- Summer -->
+                            <div class="col-4" style="text-align: center;">
+                                <button name="action_select_template" type="object" 
+                                        context="{'default_selected_template': 'summer'}"
+                                        class="btn btn-light" style="padding: 10px; border: 2px solid #dee2e6; border-radius: 8px; width: 100%;">
+                                    <img src="/backend_launcher/static/img/backgrounds/summer.png" 
+                                         alt="Summer" 
+                                         style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px;"/>
+                                    <div style="margin-top: 8px; font-weight: bold;">Summer Ocean</div>
+                                </button>
+                            </div>
+                            
+                            <!-- Autumn -->
+                            <div class="col-4" style="text-align: center;">
+                                <button name="action_select_template" type="object" 
+                                        context="{'default_selected_template': 'autumn'}"
+                                        class="btn btn-light" style="padding: 10px; border: 2px solid #dee2e6; border-radius: 8px; width: 100%;">
+                                    <img src="/backend_launcher/static/img/backgrounds/autumn.png" 
+                                         alt="Autumn" 
+                                         style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px;"/>
+                                    <div style="margin-top: 8px; font-weight: bold;">Autumn Forest</div>
+                                </button>
+                            </div>
+                            
+                            <!-- Winter -->
+                            <div class="col-4" style="text-align: center;">
+                                <button name="action_select_template" type="object" 
+                                        context="{'default_selected_template': 'winter'}"
+                                        class="btn btn-light" style="padding: 10px; border: 2px solid #dee2e6; border-radius: 8px; width: 100%;">
+                                    <img src="/backend_launcher/static/img/backgrounds/winter.png" 
+                                         alt="Winter" 
+                                         style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px;"/>
+                                    <div style="margin-top: 8px; font-weight: bold;">Winter Snow</div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hidden fields -->
+                    <field name="theme_id" invisible="1"/>
+                    <field name="selected_template" invisible="1"/>
+                </sheet>
+                <footer>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Wizard Action -->
+    <record id="action_background_template_wizard" model="ir.actions.act_window">
+        <field name="name">Select Background Template</field>
+        <field name="res_model">background.template.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

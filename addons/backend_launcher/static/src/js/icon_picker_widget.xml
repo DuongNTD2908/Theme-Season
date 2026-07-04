@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <!-- Icon Picker Dialog Template -->
+    <t t-name="backend_launcher.IconPickerDialog">
+        <Dialog title="'🎨 Select Icon'" size="'lg'">
+            <div class="icon-picker-container">
+                <div class="alert alert-info mb-3" role="alert">
+                    <i class="fa fa-info-circle me-2"/>
+                    <strong>Instructions:</strong> Click on the icon you want to use for the particle effect.
+                </div>
+                
+                <div t-foreach="categories" t-as="category" t-key="category.title" class="icon-category">
+                    <h5 class="category-title"><t t-esc="category.title"/></h5>
+                    <div class="icon-grid">
+                        <button t-foreach="category.icons" t-as="icon" t-key="icon"
+                                type="button"
+                                class="icon-btn btn btn-secondary"
+                                t-on-click="() => this.selectIcon(icon)">
+                            <t t-esc="icon"/>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </Dialog>
+    </t>
+
+    <!-- Icon Picker Button Template (for widget) -->
+    <t t-name="backend_launcher.IconPickerButton">
+        <button type="button" class="btn btn-secondary o_icon_picker_button" 
+                t-on-click="openIconPicker"
+                title="Select icon from available list">
+            🎨 Select Icon
+        </button>
+    </t>
+
+</templates>

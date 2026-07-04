@@ -1,0 +1,433 @@
+/* ==========================================================================
+   GIAO DIỆN MODERN GRID - DYNAMIC LAYOUT
+   Style: Glassmorphism (Theo phong cách Hexagon cũ của bạn)
+   ========================================================================== */
+
+/* 1. Container Chính (Nền & Bố cục chung) */
+.mk_app_menu.dropdown-menu {
+  display: flex !important;
+  flex-direction: column !important;
+  right: 0 !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  max-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: none;
+  border-radius: 0;
+  user-select: none;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+
+  /* Giữ nguyên nền Gradient của bạn */
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+
+  /* Scrollbar đẹp */
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+  &::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    &:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+  }
+}
+
+/* 2. Thanh Tìm Kiếm (Giữ nguyên style của bạn) */
+.mk_sticky_search_bar {
+  padding: 20px 15px 15px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: transparent; /* Để lộ nền gradient */
+
+  .mk_search_wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 600px; /* Giới hạn chiều rộng cho đẹp */
+    margin: 0 auto;
+  }
+
+  .mk_search_input {
+    width: 100%;
+    padding: 12px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px; /* Bo tròn hơn */
+    background-color: rgba(255, 255, 255, 0.15); /* Kính mờ */
+    backdrop-filter: blur(10px);
+    color: white;
+    outline: none;
+    transition: all 0.3s;
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    &:focus {
+      background-color: rgba(255, 255, 255, 0.25);
+      border-color: #fff;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    }
+  }
+
+  .mk_search_icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+  }
+
+  .mk_search_clear {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    &:hover {
+      color: #ff6b6b;
+    }
+  }
+}
+
+/* =========================================
+   THEME: SNOWY WHITE (Nền Tuyết Trắng)
+   Layout: 4 Columns Grid - Frozen Glass Style
+========================================= */
+
+/* 3. Lưới Ứng Dụng (Dynamic Grid) */
+.my_custom_grid {
+  display: grid;
+  /* Mặc định 4 cột như yêu cầu cũ */
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 25px;
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+
+  /* Responsive: Co lại khi màn hình nhỏ */
+  @media (max-width: 992px) {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr) !important;
+    padding: 10px 20px;
+  }
+}
+
+.mk_app_item_link {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center;
+  padding: 20px;
+  min-height: 140px;
+
+  /* --- STYLE KÍNH BĂNG TRÊN NỀN TRẮNG --- */
+  
+  /* Nền trắng đục pha chút xanh băng (AliceBlue), độ trong suốt cao */
+  background: rgba(240, 248, 255, 0.65); 
+  
+  /* Viền trắng mờ để tách biệt với nền tuyết xung quanh */
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  
+  /* Bo góc mềm mại (không dùng lục giác nữa) */
+  border-radius: 20px; 
+  
+  /* Hiệu ứng mờ nền phía sau */
+  backdrop-filter: blur(12px); 
+  
+  /* Bóng đổ màu xám xanh lạnh (Cool Gray Shadow) thay vì đen */
+  box-shadow: 
+    0 10px 25px rgba(174, 190, 205, 0.3), /* Bóng xa */
+    0 2px 5px rgba(174, 190, 205, 0.1);   /* Bóng gần */
+
+  text-decoration: none !important;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+
+  /* Hiệu ứng phản chiếu ánh sáng (Light reflection) */
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+      120deg,
+      transparent,
+      rgba(255, 255, 255, 0.8),
+      transparent
+    );
+    transform: skewX(-25deg);
+    transition: 0.5s;
+    pointer-events: none;
+  }
+
+  /* Icon */
+  .mk_app_icon_wrapper img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    /* Bóng đổ nhẹ cho icon để nổi lên bề mặt băng */
+    filter: drop-shadow(0 4px 6px rgba(100, 110, 120, 0.2)); 
+    transition: transform 0.3s;
+  }
+
+  /* Label */
+  .mk_app_label {
+    /* Màu chữ đậm (Xanh biển sâu hoặc Xám than) để đọc được trên nền trắng */
+    color: #2c3e50; 
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    /* Shadow trắng giúp chữ sắc nét hơn trên nền kính */
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 1);
+    letter-spacing: 0.3px;
+  }
+
+  /* HOVER EFFECT */
+  &:hover {
+    transform: translateY(-8px); /* Nổi lên khi di chuột */
+    
+    /* Khi hover: Nền trắng rõ hơn */
+    background: rgba(255, 255, 255, 0.95);
+    border-color: #fff;
+    
+    /* Bóng đổ sâu hơn và đậm hơn chút */
+    box-shadow: 
+      0 20px 40px rgba(135, 150, 170, 0.25),
+      0 0 0 1px rgba(200, 220, 255, 0.5); /* Viền sáng nhẹ */
+
+    &::before {
+      left: 150%; /* Chạy hiệu ứng ánh sáng */
+    }
+
+    .mk_app_icon_wrapper img {
+      transform: scale(1.15); /* Phóng to icon */
+    }
+    
+    .mk_app_label {
+        color: #1a73e8; /* Đổi màu chữ sang xanh dương khi hover */
+    }
+  }
+}
+
+/* 5. Style cho Ô Trống (Empty Slot) - Dạng "hố tuyết" */
+.mk_app_item_link.empty_slot_link {
+  background: rgba(230, 240, 250, 0.4); /* Màu nền tối hơn chút so với nền tuyết */
+  border: 2px dashed rgba(180, 200, 220, 0.6); /* Viền nét đứt màu xanh xám */
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.02); /* Đổ bóng vào trong tạo cảm giác lõm xuống */
+  backdrop-filter: none;
+
+  i {
+    font-size: 32px;
+    color: rgba(160, 180, 200, 0.6); /* Icon màu xám nhạt */
+    margin-bottom: 10px;
+    transition: all 0.3s;
+  }
+
+  span {
+    font-size: 13px;
+    color: rgba(160, 180, 200, 0.8);
+    font-style: italic;
+    font-weight: normal;
+  }
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.6);
+    border-color: #5d9cec; /* Viền xanh dương khi hover */
+    transform: scale(1.03); /* Chỉ phóng to nhẹ */
+    box-shadow: 0 4px 10px rgba(174, 190, 205, 0.2);
+
+    i {
+      color: #5d9cec;
+      transform: rotate(90deg);
+    }
+    span {
+      color: #5d9cec;
+    }
+  }
+}
+
+
+/* 6. Nút Load More (Xem tất cả) */
+.mk_load_more_btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* 7. Giao diện Full List (Fallback) - Giữ nguyên của bạn */
+.mk_full_list_view {
+  width: 100%;
+  padding: 20px;
+
+  .mk_view_header {
+    margin-bottom: 20px;
+    text-align: center;
+
+    .mk_back_btn {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      transition: all 0.3s;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.3);
+      }
+    }
+  }
+
+  .mk_apps_grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    position: relative;
+    z-index: 1;
+    justify-content: center;
+    gap: 15px;
+
+    .o_app {
+      flex: 0 0 auto;
+      width: calc(20% - 15px);
+      min-width: 100px;
+      background: none !important;
+      position: relative;
+      z-index: 1;
+      animation: fadeInUp 0.3s ease-out forwards;
+      opacity: 0;
+
+      @for $i from 1 through 20 {
+        &:nth-child(#{$i}) {
+          animation-delay: #{$i * 0.03}s;
+        }
+      }
+
+      > a {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 12px;
+        border-radius: 12px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+
+        &::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          border-radius: 12px;
+          background: rgba(255, 255, 255, 0.05);
+          opacity: 0;
+          transition: opacity 0.3s ease;
+        }
+
+        .mk_app_icon_wrapper {
+          position: relative;
+
+          &::after {
+            content: "";
+            position: absolute;
+            inset: -4px;
+            border-radius: 18px;
+            background: linear-gradient(
+              135deg,
+              rgba(255, 255, 255, 0.3),
+              rgba(255, 255, 255, 0.1)
+            );
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: -1;
+          }
+        }
+
+        .mk_app_icon {
+          width: 100%;
+          padding: 12px;
+          max-width: 70px;
+          border-radius: 14px;
+          background: linear-gradient(145deg, #ffffff, #f0f0f0);
+          transform-origin: center bottom;
+          transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15),
+            0 2px 4px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+          display: block;
+        }
+
+        .mk_app_label {
+          color: #ffffff;
+          font-weight: 600;
+          font-size: 13px;
+          margin-top: 10px;
+          text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+          transition: all 0.3s ease;
+          letter-spacing: 0.3px;
+          text-align: center;
+        }
+      }
+
+      &:hover > a {
+        &::before {
+          opacity: 1;
+        }
+
+        .mk_app_icon_wrapper::after {
+          opacity: 1;
+        }
+
+        .mk_app_icon {
+          transform: translateY(-8px) scale(1.08);
+          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25),
+            0 6px 12px rgba(0, 0, 0, 0.15), 0 0 20px rgba(255, 255, 255, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        }
+
+        .mk_app_name {
+          color: #fff;
+          transform: translateY(-2px);
+          text-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+        }
+      }
+    }
+  }
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

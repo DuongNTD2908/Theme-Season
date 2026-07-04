@@ -1,0 +1,499 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* add_app_manager
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-12 03:33+0000\n"
+"PO-Revision-Date: 2026-01-12 03:33+0000\n"
+"Last-Translator: \n"
+"Language-Team: Dun & Khim\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "<span class=\"o_form_label font-weight-bold\">CSS Editor</span>"
+msgstr "<span class=\"o_form_label font-weight-bold\">Trình soạn thảo CSS</span>"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "<span class=\"o_form_label font-weight-bold\">Templates</span>"
+msgstr "<span class=\"o_form_label font-weight-bold\">Mẫu</span>"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "<span class=\"text-muted mr-2\">slots</span>"
+msgstr "<span class=\"text-muted mr-2\">ô</span>"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid ""
+"<strong>Base Layout:</strong> This layout is set as base layout for one or more\n"
+"              companies."
+msgstr "<strong>Bố cục cơ bản:</strong> Bố cục này được đặt làm bố cục cơ bản cho một hoặc nhiều\n              công ty."
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Activate"
+msgstr "Kích hoạt"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__active
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__is_active
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_app_manager_search
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_search
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_app_manager_search
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_search
+msgid "All"
+msgstr "Tất cả"
+
+#. module: add_app_manager
+#: model:ir.module.category,name:add_app_manager.module_add_app_manager
+msgid "App Management"
+msgstr "Quản lý ứng dụng"
+
+#. module: add_app_manager
+#: model:ir.actions.act_window,name:add_app_manager.action_add_app_manager
+#: model:ir.ui.menu,name:add_app_manager.menu_add_app_manager_root
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_app_manager_form
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_app_manager_list
+msgid "App Manager"
+msgstr "Quản lý ứng dụng"
+
+#. module: add_app_manager
+#: model:ir.model,name:add_app_manager.model_add_app_manager
+msgid "App Manager Entry"
+msgstr "Mục Quản lý ứng dụng"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_template__autumn
+msgid "Autumn (Golden Leaves)"
+msgstr "Mùa Thu (Lá Vàng)"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__is_base_layout
+#: model:ir.model.fields,field_description:add_app_manager.field_res_company__base_layout_id
+msgid "Base Layout"
+msgstr "Bố cục cơ bản"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "CSS & SCSS"
+msgstr "CSS & SCSS"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__layout_css_content
+msgid "CSS Content"
+msgstr "Nội dung CSS"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__css_editor_mode
+msgid "CSS Editor Mode"
+msgstr "Chế độ Soạn thảo CSS"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__css_template
+msgid "CSS Template"
+msgstr "Mẫu CSS"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid ""
+"CSS content will be automatically compiled from SCSS or entered directly..."
+msgstr "Nội dung CSS sẽ được tự động biên dịch từ SCSS hoặc nhập trực tiếp..."
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__can_edit_active
+msgid "Can Edit Active"
+msgstr "Có thể sửa trạng thái hoạt động"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_app_manager.py:0
+msgid ""
+"Cannot add menu '%s' because its parent menu '%s' already exists in the "
+"list."
+msgstr "Không thể thêm menu '%s' vì menu cha '%s' đã tồn tại trong danh sách."
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_customize__css_template
+msgid "Choose a pre-made CSS template to load"
+msgstr "Chọn một mẫu CSS có sẵn để tải"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Close"
+msgstr "Đóng"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_editor_mode__collapsed
+msgid "Collapsed"
+msgstr "Thu gọn"
+
+#. module: add_app_manager
+#: model:ir.actions.act_window,name:add_app_manager.action_res_company_layout
+#: model:ir.model,name:add_app_manager.model_res_company
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__company_ids
+#: model:ir.ui.menu,name:add_app_manager.menu_add_app_manager_companies
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Companies"
+msgstr "Công ty"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_company_tree_layout
+msgid "Companies Layout"
+msgstr "Bố cục Công ty"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "Companies using this layout"
+msgstr "Các công ty sử dụng bố cục này"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_customize__company_ids
+msgid "Companies using this layout. Leave empty to apply to all companies."
+msgstr "Các công ty sử dụng bố cục này. Để trống để áp dụng cho tất cả các công ty."
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__create_uid
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__create_date
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_company_form_add_layout
+msgid "Current Layout CSS"
+msgstr "CSS Bố cục Hiện tại"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_res_company__layout_css_content
+msgid "Custom Layout CSS"
+msgstr "CSS Bố cục Tùy chỉnh"
+
+#. module: add_app_manager
+#: model:ir.actions.act_window,name:add_app_manager.action_add_customize
+#: model:ir.ui.menu,name:add_app_manager.menu_add_customize
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_list
+msgid "Customizations"
+msgstr "Tùy chỉnh"
+
+#. module: add_app_manager
+#: model:ir.model,name:add_app_manager.model_add_customize
+msgid "Customizations (SCSS/CSS/XML)"
+msgstr "Tùy chỉnh (SCSS/CSS/XML)"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Deactivate"
+msgstr "Hủy kích hoạt"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_res_company__base_layout_id
+msgid ""
+"Default layout for this company. Activated when no other layout is active."
+msgstr "Bố cục mặc định cho công ty này. Được kích hoạt khi không có bố cục nào khác hoạt động."
+
+#. module: add_app_manager
+#: model:res.groups,name:add_app_manager.group_add_app_manager_designer
+msgid "Designer"
+msgstr "Nhà thiết kế"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__display_name
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_editor_mode__edit
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Edit"
+msgstr "Sửa"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "Error loading template: %s"
+msgstr "Lỗi khi tải mẫu: %s"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Ex: My Apps"
+msgstr "Vd: Ứng dụng của tôi"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__layout_file_scss
+msgid "File SCSS"
+msgstr "Tệp SCSS"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "General Settings"
+msgstr "Cài đặt chung"
+
+#. module: add_app_manager
+#: model:ir.model,name:add_app_manager.model_ir_http
+msgid "HTTP Routing"
+msgstr "Định tuyến HTTP"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_customize__title_color
+msgid "Hex Color (Ex: #ffffff)"
+msgstr "Mã màu Hex (Vd: #ffffff)"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__id
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__id
+msgid "ID"
+msgstr "ID"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_app_manager_search
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_search
+msgid "Inactive"
+msgstr "Không hoạt động"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "Invalid template!"
+msgstr "Mẫu không hợp lệ!"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_customize__is_base_layout
+msgid "Is this the base layout for any company"
+msgstr "Đây có phải là bố cục cơ bản cho bất kỳ công ty nào không"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__write_uid
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__write_date
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Layout Customization"
+msgstr "Tùy chỉnh Bố cục"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_company_form_add_layout
+msgid "Layout Settings"
+msgstr "Cài đặt Bố cục"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_app_manager__menu_id
+msgid "Link to an existing menu item"
+msgstr "Liên kết đến một mục menu hiện có"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Load CSS from selected template"
+msgstr "Tải CSS từ mẫu đã chọn"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Load Template"
+msgstr "Tải Mẫu"
+
+#. module: add_app_manager
+#: model:ir.ui.menu,name:add_app_manager.menu_add_app_manager
+msgid "Manage Apps"
+msgstr "Quản lý ứng dụng"
+
+#. module: add_app_manager
+#: model:res.groups,name:add_app_manager.group_add_app_manager_manager
+msgid "Manager"
+msgstr "Quản lý"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__menu_id
+msgid "Menu Item"
+msgstr "Mục Menu"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__name
+msgid "Name"
+msgstr "Tên"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__note
+msgid "Note"
+msgstr "Ghi chú"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_customize__slot_count
+msgid "Number of slots used in the navbar hex grid"
+msgstr "Số lượng được sử dụng trong lưới lục giác thanh điều hướng"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_template__original
+msgid "Original (Blue/Purple)"
+msgstr "Bản gốc (Xanh/Tím)"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "Please select a template first!"
+msgstr "Vui lòng chọn một mẫu trước!"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "Please select at least one company to apply this layout!"
+msgstr "Vui lòng chọn ít nhất một công ty để áp dụng bố cục này!"
+
+#. module: add_app_manager
+#: model:ir.module.category,description:add_app_manager.module_add_app_manager
+msgid "Quản lý theme theo mùa"
+msgstr "Quản lý theme theo mùa"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__layout_filename_scss
+msgid "SCSS File Name"
+msgstr "Tên tệp SCSS"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_app_manager__stt
+msgid "STT"
+msgstr "STT"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Save"
+msgstr "Lưu"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_app_manager_search
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_search
+msgid "Search App"
+msgstr "Tìm kiếm Ứng dụng"
+
+#. module: add_app_manager
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "Select template..."
+msgstr "Chọn mẫu..."
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_res_company__show_navbar_title
+msgid "Show Navbar Title"
+msgstr "Hiện tiêu đề thanh điều hướng"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__show_title
+msgid "Show Title"
+msgstr "Hiện tiêu đề"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__slot_count
+msgid "Slot Count"
+msgstr "Số lượng"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_app_manager__stt
+msgid "Slot number: 1..N for grid, -1 means unassigned"
+msgstr "Số thứ tự ô: 1..N cho lưới, -1 nghĩa là chưa gán"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_template__spring
+msgid "Spring (Cherry Blossom)"
+msgstr "Mùa Xuân (Hoa Anh Đào)"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_template__summer
+msgid "Summer (Ocean & Sun)"
+msgstr "Mùa Hạ (Biển & Nắng)"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "Template file not found: %s"
+msgstr "Không tìm thấy tệp mẫu: %s"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid ""
+"The 'libsass' library is not installed on the server. Please run: pip "
+"install libsass"
+msgstr "Thư viện 'libsass' chưa được cài đặt trên máy chủ. Vui lòng chạy: pip install libsass"
+
+#. module: add_app_manager
+#: model:ir.model.fields,help:add_app_manager.field_add_app_manager__company_id
+msgid "The company this configuration belongs to"
+msgstr "Công ty mà cấu hình này thuộc về"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_customize.py:0
+msgid "This layout is not activated!"
+msgstr "Bố cục này chưa được kích hoạt!"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__title
+msgid "Title"
+msgstr "Tiêu đề"
+
+#. module: add_app_manager
+#: model:ir.model.fields,field_description:add_app_manager.field_add_customize__title_color
+msgid "Title Color"
+msgstr "Màu tiêu đề"
+
+#. module: add_app_manager
+#: model_terms:ir.actions.act_window,help:add_app_manager.action_add_app_manager
+msgid "Tạo cấu hình Menu mới cho Công ty này"
+msgstr "Tạo cấu hình Menu mới cho Công ty này"
+
+#. module: add_app_manager
+#: model:ir.model,name:add_app_manager.model_res_users
+msgid "User"
+msgstr "Người dùng"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_editor_mode__view
+#: model_terms:ir.ui.view,arch_db:add_app_manager.view_add_customize_form
+msgid "View"
+msgstr "Xem"
+
+#. module: add_app_manager
+#: model:ir.model.fields.selection,name:add_app_manager.selection__add_customize__css_template__winter
+msgid "Winter (Ice Blue)"
+msgstr "Mùa Đông (Băng Xanh)"
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/res_company.py:0
+msgid "You do not have permission to edit Layout Settings."
+msgstr "Bạn không có quyền chỉnh sửa Cài đặt Bố cục."
+
+#. module: add_app_manager
+#. odoo-python
+#: code:addons/add_app_manager/models/add_app_manager.py:0
+msgid "You do not have permission to perform this action."
+msgstr "Bạn không có quyền thực hiện hành động này."
